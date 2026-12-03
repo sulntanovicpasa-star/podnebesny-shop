@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d1c">
+<title>Поднебесный шоп</title>
+<style>
+:root{--bg:#0d0b16;--panel:#171326;--panel2:#211a35;--text:#f6f1ff;--muted:#aaa0bf;--purple:#9b6cff;--pink:#d28cff;--line:#302744}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#352254 0,transparent 48%),var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:760px;margin:auto;padding:22px 16px 44px}
+header{padding:26px 20px 22px;border:1px solid #44335f;border-radius:24px;background:linear-gradient(135deg,#25183c,#151123 72%);box-shadow:0 18px 50px #0005}
+.eyebrow{color:#c6a9ff;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800}
+h1{font-size:clamp(28px,7vw,42px);line-height:1.05;margin:9px 0 10px;letter-spacing:-.04em}
+header p{margin:0;color:#c4bad7;max-width:510px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pill{border:1px solid #55416f;border-radius:999px;padding:7px 11px;color:#e3d4ff;font-size:12px}
+h2{font-size:19px;margin:26px 2px 12px}
+.tabs{display:flex;gap:8px;overflow:auto;padding:2px 0 9px}
+.tab{white-space:nowrap;border:1px solid var(--line);background:#171326;color:#c9bfd9;border-radius:13px;padding:10px 13px;font-weight:650;cursor:pointer}
+.tab.active{background:#35244f;border-color:#9567d6;color:white}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:linear-gradient(160deg,#1d1730,#141120);border:1px solid var(--line);border-radius:18px;padding:15px;min-height:180px;display:flex;flex-direction:column}
+.icon{width:42px;height:42px;border-radius:13px;background:#302047;display:grid;place-items:center;font-size:21px;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px}
+.bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:16px}
+.price{font-weight:750;color:#e1caff;font-size:13px}
+button{font:inherit}.order{border:0;border-radius:11px;padding:9px 12px;background:linear-gradient(120deg,#9864ee,#bd78e8);color:white;font-weight:750;cursor:pointer}
+.notice{margin-top:18px;padding:13px 15px;border:1px solid #3c3150;border-radius:14px;color:#bcb2cd;font-size:12px;background:#151120}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.action{display:flex;justify-content:center;align-items:center;text-decoration:none;text-align:center;padding:13px;border-radius:14px;font-weight:750}
+.primary{background:#8d5be0;color:white}.secondary{background:#211a32;border:1px solid #48365f;color:#e7d9ff}
+footer{text-align:center;color:#766d89;font-size:12px;padding:24px 0 0}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.card{min-height:155px}.actions{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">магазин цифровых услуг</div>
+  <h1>☁️ Поднебесный шоп</h1>
+  <p>Каталог услуг, заказ и связь с администрацией — всё в одном месте.</p>
+  <div class="pills"><span class="pill">⭐ Telegram Stars</span><span class="pill">🛡️ DEF</span><span class="pill">💬 Поддержка</span></div>
+</header>
+
+<h2>Каталог</h2>
+<div class="tabs" role="tablist" aria-label="Категории">
+  <button class="tab active" data-cat="all">Все услуги</button>
+  <button class="tab" data-cat="def">🛡️ DEF</button>
+  <button class="tab" data-cat="identity">👤 Личности</button>
+  <button class="tab" data-cat="username">@ Юзернеймы</button>
+</div>
+<div class="grid" id="catalog">
+  <article class="card" data-cat="def"><div class="icon">🛡️</div><h3>DEF — защита</h3><p>Защитные и профилактические услуги для собственных аккаунтов и сообществ.</p><div class="bottom"><span class="price">Цена по запросу</span><button class="order" data-item="DEF — защита">Заказать</button></div></article>
+  <article class="card" data-cat="identity"><div class="icon">👤</div><h3>Личности</h3><p>Категория цифровых оформлений и легальных услуг. Без чужих персональных данных.</p><div class="bottom"><span class="price">Цена по запросу</span><button class="order" data-item="Личности">Заказать</button></div></article>
+  <article class="card" data-cat="username"><div class="icon">@</div><h3>Юзернеймы</h3><p>Подбор и консультация по доступным именам пользователей.</p><div class="bottom"><span class="price">Цена по запросу</span><button class="order" data-item="Юзернеймы">Заказать</button></div></article>
+</div>
+
+<div class="notice"><strong>⭐ Оплата</strong><br>Оплата производится напрямую администрации. Для оформления заказа и оплаты напишите администратору <strong>@cvkme</strong>. После согласования стоимости администратор сообщит дальнейшие инструкции по оплате.</div>
+<div class="actions">
+  <a class="action primary" href="https://t.me/cvkme" target="_blank" rel="noopener">💳 Оплатить — написать администрации</a>
+  <a class="action secondary" href="https://t.me/cvkme" target="_blank" rel="noopener">💬 Связаться с @cvkme</a>
+</div>
+<footer>Поднебесный шоп · Демоверсия</footer>
+</div>
+<script>
+const tabs=[...document.querySelectorAll('.tab')], cards=[...document.querySelectorAll('.card')];
+tabs.forEach(tab=>tab.addEventListener('click',()=>{
+  tabs.forEach(t=>t.classList.toggle('active',t===tab));
+  cards.forEach(card=>card.hidden=tab.dataset.cat!=='all'&&card.dataset.cat!==tab.dataset.cat);
+}));
+document.querySelectorAll('.order').forEach(btn=>btn.addEventListener('click',()=>{
+  const item=encodeURIComponent('Здравствуйте! Хочу заказать услугу: '+btn.dataset.item+'. Подскажите, пожалуйста, условия и стоимость.');
+  window.open('https://t.me/cvkme?text='+item,'_blank','noopener');
+}));
+</script>
+</body>
+</html>
