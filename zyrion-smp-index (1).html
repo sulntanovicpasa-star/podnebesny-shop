@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d19">
+<meta name="description" content="ZYRION SMP — Minecraft Java и Bedrock сервер.">
+<title>ZYRION SMP — Главная</title>
+<style>
+:root{--bg:#0e0b16;--bg2:#151020;--panel:#1b1628;--panel2:#241d35;--line:rgba(190,166,255,.14);--purple:#9871ed;--purple2:#b69aff;--text:#f2eff8;--muted:#a49bb7;--green:#75d6a0;--yellow:#e8c477;--red:#ed777f;--side:260px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{min-height:100vh;background:radial-gradient(ellipse at 70% -15%,rgba(112,76,174,.19),transparent 48%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--purple2);outline-offset:3px}::selection{background:var(--purple);color:white}
+.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:var(--side);z-index:100;background:rgba(18,14,28,.97);border-right:1px solid var(--line);backdrop-filter:blur(20px);display:flex;flex-direction:column;padding:24px 16px;transition:transform .25s}.main{margin-left:var(--side);min-height:100vh;display:flex;flex-direction:column}.topbar{height:74px;position:sticky;top:0;z-index:80;background:rgba(16,13,25,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px}.top-left,.top-right{display:flex;align-items:center;gap:14px}.page-title{font-size:16px;font-weight:850}.top-sub{font-size:11px;color:var(--muted);margin-top:4px}.content{width:100%;max-width:1500px;margin:0 auto;padding:32px 34px;flex:1}.footer{border-top:1px solid var(--line);padding:22px 34px;color:var(--muted);font-size:12px}
+.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 30px}.brand-mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#c1a8ff,#7049c0);display:grid;place-items:center;font-size:21px;font-weight:950;box-shadow:0 8px 28px #8e65df45}.brand-name{font-weight:950;letter-spacing:1.5px;font-size:18px}.brand-sub{font-size:9px;color:var(--muted);letter-spacing:2px;margin-top:3px}.nav-label{font-size:10px;font-weight:850;letter-spacing:1.7px;color:#777087;padding:15px 12px 8px}.nav-list{display:grid;gap:5px}.nav-link{height:45px;padding:0 13px;border:1px solid transparent;border-radius:12px;background:transparent;color:var(--muted);display:flex;align-items:center;gap:12px;text-align:left;font-size:13px;font-weight:700;transition:.2s}.nav-link:hover{background:var(--panel);color:white}.nav-link.active{background:linear-gradient(100deg,#8f66dc38,#8f66dc10);color:var(--purple2);border-color:#ab8bff28}.nav-icon{width:22px;text-align:center;font-size:17px}.side-bottom{margin-top:auto;padding-top:20px}.side-server{padding:14px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}.status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--yellow);margin-right:7px}.side-status{font-size:11px;color:var(--yellow);font-weight:800}.side-caption{font-size:10px;color:var(--muted);margin-top:7px}
+.btn{min-height:42px;padding:0 17px;border-radius:11px;border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:12px;font-weight:800;transition:.2s}.primary{background:linear-gradient(135deg,#a17cf0,#744ec2);color:white;box-shadow:0 7px 22px #875bd233}.primary:hover{transform:translateY(-2px);box-shadow:0 10px 28px #875bd255}.secondary{background:var(--panel);border-color:var(--line);color:var(--text)}.secondary:hover{background:var(--panel2);border-color:var(--purple)}.small{min-height:34px;padding:0 12px;font-size:11px}.icon-btn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--text);display:grid;place-items:center}.menu-toggle{display:none}
+.page{display:none;animation:appear .25s ease}.page.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.heading{margin-bottom:23px}.eyebrow,.tag{display:inline-flex;align-items:center;gap:7px;border:1px solid #9871ed35;background:#9871ed16;color:var(--purple2);border-radius:30px;padding:6px 10px;font-size:10px;font-weight:850;letter-spacing:1px}.h1{font-size:clamp(25px,3vw,36px);font-weight:950;letter-spacing:-1px;line-height:1.12;margin-top:14px}.desc{font-size:13px;line-height:1.75;color:var(--muted);margin-top:9px;max-width:720px}.grid{display:grid;gap:17px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.card{background:linear-gradient(145deg,#251e36f5,#191526f5);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 15px 50px #00000026}.card h3{font-size:15px;font-weight:850}.card p{font-size:12px;line-height:1.7;color:var(--muted);margin-top:7px}.divider{height:1px;background:var(--line);margin:17px 0}.muted{color:var(--muted)}.mt{margin-top:17px}.between{display:flex;align-items:center;justify-content:space-between;gap:12px}.connection{position:relative;overflow:hidden;transition:.22s}.connection:hover{transform:translateY(-3px);border-color:#a988ff66}.connection:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;right:-85px;top:-90px;background:#8f69de13;pointer-events:none}.conn-type{font-size:10px;letter-spacing:1.6px;color:var(--purple2);font-weight:900;margin-bottom:12px}.ip{font-size:12px;font-weight:800;line-height:1.7;overflow-wrap:anywhere}.meta{font-size:11px;color:var(--muted);margin-top:8px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}
+.hero{min-height:340px;position:relative;overflow:hidden;border:1px solid #b69aff30;border-radius:26px;padding:38px;background:radial-gradient(ellipse at 80% 45%,#7652b94c,transparent 42%),linear-gradient(115deg,#211831,#151020 70%);display:flex;align-items:center}.hero-copy{position:relative;z-index:2;max-width:650px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-2px;font-weight:1000;margin:17px 0 13px}.hero p{font-size:14px;color:#c0b7d1;line-height:1.8;max-width:530px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.hero-art{position:absolute;right:6%;top:50%;transform:translateY(-50%);width:230px;height:230px;border:1px solid #b69aff3a;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 90px #9871ed20,inset 0 0 60px #9871ed13}.hero-art:before,.hero-art:after{content:"";position:absolute;inset:18px;border:1px solid #b69aff30;border-radius:50%;transform:rotateX(65deg) rotate(25deg)}.hero-art:after{transform:rotateX(65deg) rotate(-35deg)}.hero-z{width:112px;height:112px;border-radius:30px;background:linear-gradient(145deg,#c2a8ff,#6742b1);display:grid;place-items:center;font-size:64px;font-weight:1000;box-shadow:0 15px 55px #9871ed55;transform:rotate(-8deg)}
+.section-row{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:28px 0 15px}.section-row h2{font-size:18px;font-weight:900}.section-row p{font-size:11px;color:var(--muted);margin-top:5px}.feature-icon{font-size:23px;margin-bottom:12px}.rank-card{position:relative;overflow:hidden}.rank-card:before{content:"";position:absolute;right:-30px;top:-40px;width:110px;height:110px;border-radius:50%;background:#9871ed16}.rank-name{font-size:17px;font-weight:950;letter-spacing:1px}.rank-note{font-size:11px;color:var(--muted);margin-top:8px}.banner{margin-top:20px;padding:25px;border:1px solid #9871ed35;border-radius:20px;background:linear-gradient(100deg,#6e4aa52b,#211831);display:flex;align-items:center;justify-content:space-between;gap:20px}.banner h2{font-size:19px}.banner p{font-size:12px;color:var(--muted);margin-top:6px}
+.list{display:grid;gap:10px}.list-row{padding:15px 16px;border:1px solid var(--line);border-radius:13px;background:#ffffff04;display:flex;align-items:flex-start;gap:12px}.list-num{flex:0 0 27px;height:27px;border-radius:9px;background:#9871ed20;color:var(--purple2);display:grid;place-items:center;font-size:11px;font-weight:900}.list-row strong{font-size:12px}.list-row p{font-size:11px;color:var(--muted);line-height:1.65;margin-top:4px}.method{min-height:190px}.method-status{font-size:10px;font-weight:900;letter-spacing:1px;color:var(--green)}.method-status.soon{color:var(--yellow)}.form-grid{display:grid;gap:12px}.field{width:100%;background:#100d19;border:1px solid var(--line);border-radius:11px;color:var(--text);padding:12px 13px;font-size:12px}.field::placeholder{color:#766d87}.toast-wrap{position:fixed;right:20px;top:88px;z-index:300;display:grid;gap:9px;pointer-events:none}.toast{min-width:230px;max-width:340px;padding:13px 16px;background:#29213b;border:1px solid #b191ff55;border-left:3px solid var(--green);border-radius:12px;font-size:12px;box-shadow:0 15px 40px #0008;animation:appear .2s}.toast.error{border-left-color:var(--red)}
+.overlay{display:none;position:fixed;inset:0;background:#000a;backdrop-filter:blur(4px);z-index:90}.overlay.active{display:block}.mobile-nav{display:none}
+@media(max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.content{padding:27px}.hero-art{right:3%;opacity:.65}}
+@media(max-width:760px){:root{--side:260px}.sidebar{transform:translateX(-105%);box-shadow:20px 0 60px #0008}.sidebar.open{transform:translateX(0)}.main{margin-left:0}.menu-toggle{display:grid}.topbar{height:66px;padding:0 14px}.content{padding:21px 14px 105px}.footer{padding:18px 14px 95px}.g2,.g3,.g4{grid-template-columns:1fr}.hero{padding:25px 21px;min-height:370px;align-items:flex-start}.hero-art{width:145px;height:145px;right:12px;top:auto;bottom:15px;transform:none;opacity:.38}.hero-z{width:70px;height:70px;border-radius:20px;font-size:42px}.hero-copy{max-width:100%}.hero p{max-width:100%}.banner{align-items:flex-start;flex-direction:column}.mobile-nav{position:fixed;bottom:0;left:0;right:0;z-index:85;display:flex;justify-content:space-around;align-items:center;padding:9px 3px calc(9px + env(safe-area-inset-bottom));background:#14101ff5;border-top:1px solid var(--line);backdrop-filter:blur(20px)}.mobile-item{border:0;background:transparent;color:var(--muted);font-size:9px;font-weight:800;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px}.mobile-item span:first-child{font-size:18px}.mobile-item.active{color:var(--purple2)}.toast-wrap{left:12px;right:12px;top:76px}.toast{max-width:none}.top-right .top-play{display:none}}
+@media(max-width:380px){.brand-name{font-size:16px}.card{padding:18px}.hero h1{font-size:34px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">Z</div><div><div class="brand-name">ZYRION SMP</div><div class="brand-sub">MINECRAFT NETWORK</div></div></div>
+  <div class="nav-label">ОСНОВНОЕ</div>
+  <nav class="nav-list">
+    <button class="nav-link active" data-page="home"><span class="nav-icon">⌂</span>Главная</button>
+    <button class="nav-link" data-page="donate"><span class="nav-icon">♛</span>Магазин донатов</button>
+    <button class="nav-link" data-page="news"><span class="nav-icon">▤</span>Новости</button>
+    <button class="nav-link" data-page="rules"><span class="nav-icon">⚖</span>Правила</button>
+  </nav>
+  <div class="nav-label">АККАУНТ</div>
+  <nav class="nav-list">
+    <button class="nav-link" data-page="profile"><span class="nav-icon">◉</span>Личный кабинет</button>
+    <button class="nav-link" data-page="support"><span class="nav-icon">✉</span>Поддержка</button>
+  </nav>
+  <div class="nav-label">ИНФОРМАЦИЯ</div>
+  <nav class="nav-list">
+    <button class="nav-link" data-page="payments"><span class="nav-icon">▣</span>Оплата</button>
+    <button class="nav-link" data-page="server"><span class="nav-icon">◇</span>О сервере</button>
+  </nav>
+  <div class="side-bottom"><div class="side-server"><div class="side-status"><span class="status-dot"></span>ZYRION SMP</div><div class="side-caption">Java + Bedrock · Играй вместе с нами</div></div></div>
+</aside>
+<div class="overlay" id="overlay"></div>
+<div class="main">
+<header class="topbar">
+  <div class="top-left"><button class="icon-btn menu-toggle" id="menuToggle" aria-label="Меню">☰</button><div><div class="page-title" id="topTitle">Главная</div><div class="top-sub">Официальный сайт ZYRION SMP</div></div></div>
+  <div class="top-right"><button class="icon-btn" id="notifications" aria-label="Уведомления">♢</button><button class="btn primary top-play" id="topPlay">Как играть ↗</button></div>
+</header>
+<main class="content">
+<section class="page active" id="page-home">
+  <div class="hero"><div class="hero-copy"><span class="eyebrow">✦ ZYRION NETWORK</span><h1>ТВОЙ МИР.<br>ТВОИ ПРАВИЛА.</h1><p>Добро пожаловать на ZYRION SMP — Minecraft-сервер для Java и Bedrock. Исследуй мир, строй собственную историю и играй вместе с сообществом.</p><div class="hero-actions"><button class="btn primary" data-go="server">Подключиться к серверу ↗</button><button class="btn secondary" data-go="donate">Посмотреть привилегии</button></div></div><div class="hero-art"><div class="hero-z">Z</div></div></div>
+  <div class="section-row"><div><h2>Подключение к серверу</h2><p>Выбери свою версию Minecraft</p></div><span class="tag">JAVA + BEDROCK</span></div>
+  <div class="grid g2">
+    <div class="card connection"><div class="conn-type">JAVA EDITION · PC</div><h3>Для компьютера</h3><p>Подключение через Minecraft Java Edition.</p><div class="divider"></div><div class="muted" style="font-size:10px">АДРЕС СЕРВЕРА</div><div class="ip mt">zyrion-smp.mc.mcfreehost.com</div><div class="meta">Версии: 1.21.1 – 26.3</div><div class="actions"><button class="btn primary small" data-copy="zyrion-smp.mc.mcfreehost.com">Копировать IP</button></div></div>
+    <div class="card connection"><div class="conn-type">BEDROCK EDITION · MOBILE / CONSOLE</div><h3>Для телефона и Bedrock</h3><p>Подключение через Minecraft Bedrock Edition.</p><div class="divider"></div><div class="muted" style="font-size:10px">АДРЕС СЕРВЕРА</div><div class="ip mt">bedrock.zyrion-smp.mc.mcfreehost.com</div><div class="meta">Версии: 1.21.40 – 1.21.70 · Порт: 47729</div><div class="actions"><button class="btn primary small" data-copy="bedrock.zyrion-smp.mc.mcfreehost.com">Копировать IP</button><button class="btn secondary small" data-copy="47729">Копировать порт</button></div></div>
+  </div>
+  <div class="section-row"><div><h2>Мир ZYRION</h2><p>Основные возможности проекта</p></div></div>
+  <div class="grid g3">
+    <div class="card"><div class="feature-icon">♛</div><h3>Привилегии</h3><p>Изучи линейку рангов и выбери подходящий уровень возможностей.</p><button class="btn secondary small mt" data-go="donate">Открыть магазин →</button></div>
+    <div class="card"><div class="feature-icon">◇</div><h3>Единое сообщество</h3><p>Играй с друзьями — сервер поддерживает Java и Bedrock Edition.</p><button class="btn secondary small mt" data-go="server">Подробнее →</button></div>
+    <div class="card"><div class="feature-icon">✦</div><h3>Поддержка проекта</h3><p>Возник вопрос по серверу или покупке? Напиши в Telegram.</p><button class="btn secondary small mt" data-go="support">Связаться →</button></div>
+  </div>
+  <div class="banner"><div><h2>Готов присоединиться?</h2><p>Скопируй адрес своего сервера и заходи в игру.</p></div><button class="btn primary" data-go="server">Инструкция по входу ↗</button></div>
+</section>
+<section class="page" id="page-server">
+  <div class="heading"><span class="eyebrow">SERVER INFORMATION</span><h1 class="h1">Подключение к ZYRION SMP</h1><p class="desc">Выбери редакцию Minecraft, добавь сервер в список и присоединяйся к игровому миру.</p></div>
+  <div class="grid g2">
+    <div class="card"><div class="conn-type">JAVA EDITION</div><h3>Компьютер · Windows / macOS / Linux</h3><p>Открой Minecraft Java Edition и перейди в раздел сетевой игры.</p><div class="divider"></div><div class="muted" style="font-size:10px">АДРЕС СЕРВЕРА</div><div class="ip mt">zyrion-smp.mc.mcfreehost.com</div><div class="meta">Поддерживаемые версии: 1.21.1 – 26.3</div><button class="btn primary small mt" data-copy="zyrion-smp.mc.mcfreehost.com">Скопировать адрес</button></div>
+    <div class="card"><div class="conn-type">BEDROCK EDITION</div><h3>Телефон · Планшет · Консоль</h3><p>В списке серверов добавь новый сервер и укажи адрес и порт.</p><div class="divider"></div><div class="muted" style="font-size:10px">АДРЕС СЕРВЕРА</div><div class="ip mt">bedrock.zyrion-smp.mc.mcfreehost.com</div><div class="meta">Версии: 1.21.40 – 1.21.70</div><div class="between mt"><div><div class="muted" style="font-size:10px">ПОРТ</div><strong style="font-size:14px">47729</strong></div><button class="btn secondary small" data-copy="47729">Копировать порт</button></div><button class="btn primary small mt" data-copy="bedrock.zyrion-smp.mc.mcfreehost.com">Скопировать адрес</button></div>
+  </div>
+  <div class="section-row"><div><h2>Как зайти на сервер</h2><p>Краткая инструкция</p></div></div>
+  <div class="grid g2">
+    <div class="card"><h3>Java Edition</h3><div class="list mt"><div class="list-row"><span class="list-num">1</span><div><strong>Открой сетевую игру</strong><p>Запусти Minecraft Java и выбери «Сетевая игра».</p></div></div><div class="list-row"><span class="list-num">2</span><div><strong>Добавь сервер</strong><p>Нажми «Добавить сервер» и вставь Java-адрес.</p></div></div><div class="list-row"><span class="list-num">3</span><div><strong>Подключись</strong><p>Сохрани сервер и нажми «Подключиться».</p></div></div></div></div>
+    <div class="card"><h3>Bedrock Edition</h3><div class="list mt"><div class="list-row"><span class="list-num">1</span><div><strong>Открой вкладку серверов</strong><p>Запусти Minecraft Bedrock и перейди в раздел «Серверы».</p></div></div><div class="list-row"><span class="list-num">2</span><div><strong>Добавь сервер</strong><p>Введи Bedrock-адрес и порт 47729.</p></div></div><div class="list-row"><span class="list-num">3</span><div><strong>Сохрани и зайди</strong><p>Проверь введённые данные и подключись.</p></div></div></div></div>
+  </div>
+  <div class="card mt"><h3>Важно</h3><p>Указанные диапазоны версий и адреса перенесены из предоставленной конфигурации сайта. Фактическая доступность сервера и совместимость конкретной версии зависят от состояния игрового сервера.</p></div>
+</section>
+<section class="page" id="page-donate">
+  <div class="heading"><span class="eyebrow">ZYRION STORE</span><h1 class="h1">Магазин привилегий</h1><p class="desc">Выбери ранг, чтобы узнать о привилегиях. Цены и точный список возможностей пока не опубликованы — они не будут придуманы от нашего имени.</p></div>
+  <div class="grid g3" id="rankGrid"></div>
+  <div class="banner"><div><h2>Не знаешь, какой ранг выбрать?</h2><p>Уточни состав привилегий и условия покупки у администрации.</p></div><a class="btn primary" href="https://t.me/CVKME?text=Привет%21%20Хочу%20купить%20привилегию%20на%20ZYRION%20SMP.%20Подскажи%2C%20пожалуйста%2C%20как%20оплатить." target="_blank" rel="noopener noreferrer">Купить донат ↗</a></div>
+</section>
+<section class="page" id="page-payments">
+  <div class="heading"><span class="eyebrow">SECURE CHECKOUT</span><h1 class="h1">Способы оплаты</h1><p class="desc">Доступные и планируемые способы оплаты покупок в ZYRION SMP.</p></div>
+  <div class="grid g3">
+    <div class="card method"><div class="method-status">● ДОСТУПНО ДЛЯ СВЯЗИ</div><h3 class="mt">Telegram Stars</h3><p>По вопросам оплаты через Telegram Stars свяжись с администрацией.</p><div class="divider"></div><div class="meta">Контакт: @CVKME</div><a class="btn primary small mt" href="https://t.me/CVKME?text=Привет%21%20Хочу%20уточнить%20оплату%20через%20Telegram%20Stars%20для%20ZYRION%20SMP." target="_blank" rel="noopener noreferrer">Написать по оплате ↗</a></div>
+    <div class="card method"><div class="method-status soon">● СКОРО</div><h3 class="mt">СБП</h3><p>Оплата через Систему быстрых платежей.</p><div class="divider"></div><span class="tag">Скоро</span></div>
+    <div class="card method"><div class="method-status soon">● СКОРО</div><h3 class="mt">Банковские карты</h3><p>Оплата банковскими картами.</p><div class="divider"></div><span class="tag">Скоро</span></div>
+  </div>
+  <div class="card mt"><h3>Безопасность оплаты</h3><p>Не отправляй пароль от игрового аккаунта или данные банковской карты в личные сообщения. Полноценная онлайн-оплата появится только после подключения защищённой серверной обработки платежей.</p></div>
+</section>
+<section class="page" id="page-news">
+  <div class="heading"><span class="eyebrow">UPDATES</span><h1 class="h1">Новости проекта</h1><p class="desc">Объявления и обновления ZYRION SMP.</p></div>
+  <div class="card"><div class="between"><span class="tag">ZYRION SMP</span><span class="muted" style="font-size:10px">Официальное объявление</span></div><h3 class="mt">Сайт ZYRION SMP обновляется</h3><p>Мы готовим удобную площадку с информацией о сервере, привилегиях и поддержке. Следи за обновлениями.</p></div>
+</section>
+<section class="page" id="page-rules">
+  <div class="heading"><span class="eyebrow">COMMUNITY GUIDELINES</span><h1 class="h1">Правила сервера</h1><p class="desc">Базовые нормы поведения для комфортной игры. Официальную редакцию правил должна подтвердить администрация.</p></div>
+  <div class="list">
+    <div class="list-row"><span class="list-num">1</span><div><strong>Уважай игроков</strong><p>Не оскорбляй, не трави и не провоцируй других участников сообщества.</p></div></div>
+    <div class="list-row"><span class="list-num">2</span><div><strong>Не используй запрещённые модификации</strong><p>Не используй читы и сторонние средства, дающие нечестное преимущество.</p></div></div>
+    <div class="list-row"><span class="list-num">3</span><div><strong>Не мешай игровому процессу</strong><p>Не создавай намеренно помехи другим игрокам и работе сервера.</p></div></div>
+    <div class="list-row"><span class="list-num">4</span><div><strong>Следуй указаниям администрации</strong><p>При спорных ситуациях обращайся к администрации и поддержке.</p></div></div>
+  </div>
+  <div class="card mt"><h3>Обрати внимание</h3><p>Это предварительный базовый раздел, а не утверждённый полный регламент. Перед публикацией администрация должна добавить точные санкции, исключения и правила игровых режимов.</p></div>
+</section>
+<section class="page" id="page-profile">
+  <div class="heading"><span class="eyebrow">PLAYER ACCOUNT</span><h1 class="h1">Личный кабинет</h1><p class="desc">Раздел игрового аккаунта ZYRION SMP.</p></div>
+  <div class="grid g2"><div class="card"><h3>Профиль игрока</h3><p>Здесь будут отображаться игровой ник, статус аккаунта, привилегия и история покупок после подключения авторизации.</p><div class="divider"></div><span class="tag">Авторизация ещё не подключена</span></div><div class="card"><h3>Покупки и заказы</h3><p>История заказов и состояние выдачи привилегий будут доступны после подключения серверной базы данных.</p><div class="divider"></div><span class="tag">Скоро</span></div></div>
+</section>
+<section class="page" id="page-support">
+  <div class="heading"><span class="eyebrow">HELP CENTER</span><h1 class="h1">Поддержка</h1><p class="desc">Если возник вопрос по подключению, привилегиям или оплате — свяжись с администрацией.</p></div>
+  <div class="grid g2"><div class="card"><h3>Telegram администратора</h3><p>Основной контакт для вопросов по проекту и покупкам.</p><div class="divider"></div><div class="ip">@CVKME</div><a class="btn primary mt" href="https://t.me/CVKME?text=Привет%21%20Нужна%20помощь%20по%20серверу%20ZYRION%20SMP.%20Мой%20вопрос%3A%20" target="_blank" rel="noopener noreferrer">Написать в поддержку ↗</a></div><div class="card"><h3>Что указать в обращении</h3><p>Кратко опиши проблему. Если вопрос связан с покупкой, укажи игровой ник и информацию о заказе. Не отправляй пароли и платёжные секреты.</p></div></div>
+</section>
+</main>
+<footer class="footer"><div class="between"><span>© <span id="year"></span> ZYRION SMP</span><span>Официальный сайт проекта</span></div></footer>
+</div>
+<nav class="mobile-nav">
+  <button class="mobile-item active" data-page="home"><span>⌂</span>Главная</button>
+  <button class="mobile-item" data-page="donate"><span>♛</span>Донаты</button>
+  <button class="mobile-item" data-page="news"><span>▤</span>Новости</button>
+  <button class="mobile-item" data-page="profile"><span>◉</span>Профиль</button>
+  <button class="mobile-item" data-page="support"><span>✉</span>Помощь</button>
+</nav>
+</div>
+<div class="toast-wrap" id="toasts" aria-live="polite"></div>
+<script>
+"use strict";
+const CONFIG={contact:"https://t.me/CVKME",pages:["home","donate","news","rules","profile","support","payments","server"],titles:{home:"Главная",donate:"Магазин донатов",news:"Новости",rules:"Правила",profile:"Личный кабинет",support:"Поддержка",payments:"Оплата",server:"О сервере"},ranks:["FAVORITE","PREMIUM","ELITE","PHOENIX","SANTA","FEMBOY","KAISER","ZYRION"]};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const toast=(message,type="success")=>{const el=document.createElement("div");el.className="toast"+(type==="error"?" error":"");el.textContent=message;$("#toasts").append(el);setTimeout(()=>{el.style.opacity="0";setTimeout(()=>el.remove(),250)},2600)};
+const copy=async value=>{try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(value)}else{const t=document.createElement("textarea");t.value=value;t.style.position="fixed";t.style.opacity="0";document.body.append(t);t.select();const ok=document.execCommand("copy");t.remove();if(!ok)throw Error("copy")}toast("Скопировано: "+value)}catch(e){toast("Не удалось скопировать. Выдели адрес вручную.","error")}};
+function navigate(page){if(!CONFIG.pages.includes(page))return;const target=$("#page-"+page);if(!target)return;$$(".page").forEach(x=>x.classList.remove("active"));target.classList.add("active");$$("[data-page]").forEach(x=>x.classList.toggle("active",x.dataset.page===page));$("#topTitle").textContent=CONFIG.titles[page];document.title=CONFIG.titles[page]+" — ZYRION SMP";history.replaceState({page},"","#"+page);window.scrollTo({top:0,behavior:"smooth"});closeMenu()}
+function openMenu(){$("#sidebar").classList.add("open");$("#overlay").classList.add("active")}
+function closeMenu(){$("#sidebar").classList.remove("open");$("#overlay").classList.remove("active")}
+function renderRanks(){$("#rankGrid").innerHTML=CONFIG.ranks.map((rank,i)=>{const message=encodeURIComponent(`Привет! Хочу купить привилегию ${rank} на ZYRION SMP. Подскажи, пожалуйста, условия и как оплатить.`);return `<article class="card rank-card"><div class="between"><span class="rank-name">${rank}</span><span class="tag">${i===7?"TOP RANK":"RANK "+String(i+1).padStart(2,"0")}</span></div><p class="rank-note">Описание возможностей и стоимость будут опубликованы после подтверждения администрацией.</p><div class="divider"></div><div class="between"><span class="muted" style="font-size:11px">Цена уточняется</span><a class="btn secondary small" href="https://t.me/CVKME?text=${message}" target="_blank" rel="noopener noreferrer">Уточнить ↗</a></div></article>`}).join("")}
+document.addEventListener("click",e=>{const nav=e.target.closest("[data-page]");if(nav){navigate(nav.dataset.page);return}const go=e.target.closest("[data-go]");if(go){navigate(go.dataset.go);return}const cp=e.target.closest("[data-copy]");if(cp){copy(cp.dataset.copy)}});
+$("#menuToggle").addEventListener("click",openMenu);$("#overlay").addEventListener("click",closeMenu);$("#topPlay").addEventListener("click",()=>navigate("server"));$("#notifications").addEventListener("click",()=>toast("Новых уведомлений пока нет."));window.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});window.addEventListener("resize",()=>{if(innerWidth>760)closeMenu()});window.addEventListener("hashchange",()=>{const p=location.hash.slice(1);if(CONFIG.pages.includes(p))navigate(p)});
+$("#year").textContent=new Date().getFullYear();renderRanks();const initial=location.hash.slice(1);navigate(CONFIG.pages.includes(initial)?initial:"home");
+</script>
+</body>
+</html>
