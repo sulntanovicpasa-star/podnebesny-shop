@@ -1,48 +1,5924 @@
-<!doctype html>
-<html lang="ru"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#100b1b"><meta name="description" content="Поднебесный шоп — каталог цифровых услуг">
-<title>Поднебесный шоп</title>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b19">
+<meta name="description" content="ZYRION SMP — игровой Minecraft сервер. Присоединяйся к нашему сообществу!">
+<title>ZYRION SMP — Minecraft Server</title>
+
 <style>
-:root{--bg:#0b0912;--panel:#171020;--line:#342747;--text:#f7f2ff;--muted:#b3a8c3;--purple:#a879ff;--gold:#ffdc91}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);background:radial-gradient(650px 330px at 50% -130px,#56357b77,transparent 70%),var(--bg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.wrap{max-width:880px;margin:auto;padding:16px 14px 45px}.top{display:flex;justify-content:space-between;align-items:center;padding:5px 2px 17px;gap:8px}.brand{font-weight:850;letter-spacing:.04em}.mark{display:inline-grid;place-items:center;width:36px;height:36px;margin-right:8px;border-radius:12px;background:linear-gradient(140deg,#b27cff,#633c9a)}
-.status,.tag{font-size:11px;color:#d7c4f6;border:1px solid #5b4478;border-radius:99px;padding:5px 9px}
-.hero{padding:27px 22px;border:1px solid #503968;border-radius:25px;background:linear-gradient(125deg,#302047,#171020 78%);box-shadow:0 18px 50px #0006}
-.kicker{font-size:11px;color:#d4b9ff;font-weight:800;letter-spacing:.17em;text-transform:uppercase}h1{font-size:clamp(32px,8vw,52px);line-height:1;letter-spacing:-.05em;margin:12px 0}.hero p{color:#c9bdd9;max-width:570px;margin:0}
-.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;padding:12px 15px;border-radius:13px;text-decoration:none;font-weight:800;border:1px solid transparent;cursor:pointer}
-.primary{color:white;background:linear-gradient(120deg,#925ce8,#bd79e8)}.ghost{color:#eee2ff;background:#ffffff09;border-color:#70588d}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.feature{padding:11px;border:1px solid #ffffff14;border-radius:14px;background:#ffffff08;color:#cfc3df;font-size:12px}.feature b{display:block;color:white;font-size:13px}
-.promise{margin:17px 2px 0;padding:13px 15px;border:1px solid #70558f;border-radius:15px;background:linear-gradient(110deg,#281b3a,#191222);color:#eee2ff;font-weight:750;text-align:center}.promise span{color:#d7b8ff}
-.head{margin:28px 2px 12px}h2{font-size:21px;margin:0;letter-spacing:-.03em}.sub{color:var(--muted);font-size:12px;margin:3px 0 0}
-.search{width:100%;padding:12px 14px;margin-bottom:10px;border-radius:13px;border:1px solid var(--line);background:var(--panel);color:white;font:inherit;outline:none}.search:focus{border-color:var(--purple)}
-.tabs{display:flex;gap:8px;overflow:auto;padding:0 0 10px;scrollbar-width:none}.tab{white-space:nowrap;padding:9px 13px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:#cfc4dc;font-weight:700}.tab.active{background:#3a2854;border-color:#9c70db;color:white}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{display:flex;flex-direction:column;min-height:195px;padding:16px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(150deg,#211831,#14101e)}.card[hidden]{display:none}.cardtop{display:flex;justify-content:space-between;align-items:center}.icon{width:43px;height:43px;display:grid;place-items:center;border-radius:14px;background:#392650;font-size:21px}.card h3{margin:12px 0 5px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}.bottom{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:16px}.price{font-size:12px;color:var(--gold);font-weight:750}.order{border:0;border-radius:11px;background:#8d5ce0;color:white;font-weight:800;padding:9px 12px}
-.empty{display:none;padding:22px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
-.pay{margin-top:24px;padding:18px;border:1px solid #594171;border-radius:20px;background:linear-gradient(130deg,#281b3a,#171120)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
-.statusboard{margin-top:13px;padding:16px;border:1px solid var(--line);border-radius:17px;background:#ffffff06}.statusboard-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.statusboard-head strong{font-size:14px}.statuslist{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:13px}.statusitem{padding:11px 9px;border-radius:12px;background:#ffffff08;border:1px solid #ffffff12;text-align:center}.statusdot{display:block;width:9px;height:9px;border-radius:50%;margin:0 auto 7px;background:#b58aff;box-shadow:0 0 12px #b58aff77}.statusitem:nth-child(2) .statusdot{background:#e8c477;box-shadow:0 0 12px #e8c47766}.statusitem:nth-child(3) .statusdot{background:#7bd6a4;box-shadow:0 0 12px #7bd6a466}.statusitem b{display:block;font-size:12px}.statusitem small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.step{padding:14px;border:1px solid var(--line);border-radius:15px;background:#ffffff06}.step b{display:block;margin:7px 0 3px}.step p{margin:0;color:var(--muted);font-size:12px}.stepnum{display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:#493064;color:#eadcff;font-weight:850;font-size:12px}.soon{display:inline-block;margin-left:8px;padding:4px 9px;border-radius:99px;background:#493064;color:#e5d2ff;font-size:10px;font-weight:850;letter-spacing:.08em;vertical-align:middle}@media(max-width:520px){.steps{grid-template-columns:1fr}}.pay p{font-size:13px;color:#c9bdd9}.note{font-size:12px;color:#d7cbe4;background:#ffffff09;border:1px solid #ffffff14;border-radius:12px;padding:11px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}details{margin-top:8px;padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:#ffffff05}summary{font-weight:700;cursor:pointer}details p{font-size:13px;color:var(--muted);margin:8px 0 0}footer{text-align:center;color:#81758f;font-size:11px;padding-top:25px}
-@media(max-width:520px){.hero{padding:23px 17px}.features{grid-template-columns:1fr 1fr}.feature:last-child{grid-column:span 2}.grid{grid-template-columns:1fr}.card{min-height:170px}.contact{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body><main class="wrap">
-<nav class="top"><div class="brand"><span class="mark">☁</span>ПОДНЕБЕСНЫЙ ШОП</div><span class="status">● Каталог открыт</span></nav>
-<section class="hero"><div class="kicker">цифровые услуги · каталог</div><h1>Поднебесный<br>шоп</h1><p>Выбери категорию и напиши администрации, чтобы уточнить наличие, условия и стоимость.</p><div class="actions"><a class="btn primary" href="#catalog">Открыть каталог ↓</a><a class="btn ghost" href="https://t.me/cvkme" target="_blank" rel="noopener">Связаться ↗</a></div></section>
-<div class="features"><div class="feature"><b>🛡️ Защита</b>Профилактика безопасности</div><div class="feature"><b>💬 Лично</b>Заказ через администрацию</div><div class="feature"><b>⭐ Условия</b>Стоимость согласуется заранее</div></div>
-<div class="promise">✨ Мы предоставляем все услуги <span>качественно и безопасно!</span></div>
-<section id="catalog"><div class="head"><h2>Каталог услуг</h2><p class="sub">Выбери раздел или воспользуйся поиском</p></div><input class="search" id="search" type="search" placeholder="🔎 Поиск по каталогу..." aria-label="Поиск по каталогу">
-<div class="tabs"><button class="tab active" data-cat="all">Все услуги</button><button class="tab" data-cat="def">🛡️ DEF</button><button class="tab" data-cat="identity">👤 Личности</button><button class="tab" data-cat="username">@ Юзернеймы</button><button class="tab" data-cat="nick">✍️ Ники</button></div>
-<div class="grid">
-<article class="card" data-cat="def"><div class="cardtop"><span class="icon">🛡️</span><span class="tag">Безопасность</span></div><h3>DEF — защита</h3><p>Консультации и профилактические меры для защиты собственных аккаунтов и сообществ.</p><div class="bottom"><span class="price">Цена по запросу</span><button class="order" data-item="DEF — защита">Заказать</button></div></article>
-<article class="card" data-cat="identity"><div class="cardtop"><span class="icon">👤</span><span class="tag">Оформление</span></div><h3>Личности</h3><p>Легальные услуги по оформлению профиля и публичной информации. Чужие персональные данные не продаются.</p><div class="bottom"><span class="price">Цена по запросу</span><button class="order" data-item="Личности">Заказать</button></div></article>
-<article class="card" data-cat="username"><div class="cardtop"><span class="icon">@</span><span class="tag">Имена</span></div><h3>Юзернеймы</h3><p>Подбор свободного имени пользователя и консультация по официальным способам его получения.</p><div class="bottom"><span class="price">Цена по запросу</span><button class="order" data-item="Юзернеймы">Заказать</button></div></article><article class="card" data-cat="nick"><div class="cardtop"><span class="icon">✍️</span><span class="tag">Никнеймы</span></div><h3>Ники</h3><p>Подбор и идеи для оригинального ника под твой стиль и пожелания.</p><div class="bottom"><span class="price">Цена по запросу</span><button class="order" data-item="Ники">Заказать</button></div></article></div><div class="empty" id="empty">Ничего не найдено. Попробуй другое название.</div></section>
-<section class="pay" id="payment"><h2>⭐ Как проходит оплата</h2><p>Оплата производится напрямую администрации. Сначала напиши администратору, уточни наличие услуги и согласуй стоимость.
-После этого администрация сообщит дальнейшие инструкции по оплате.</p><div class="note">Не отправляй оплату до согласования заказа и итоговой стоимости с администрацией.</div><div class="contact"><a class="btn primary" href="https://t.me/cvkme" target="_blank" rel="noopener">💳 Оплатить — написать администрации</a><a class="btn ghost" href="https://t.me/cvkme" target="_blank" rel="noopener">💬 Написать @cvkme</a></div></section>
-<section class="head"><h2>Как оформить заказ</h2><p class="sub">Всего три простых шага</p><div class="steps"><div class="step"><span class="stepnum">01</span><b>Выбери услугу</b><p>Найди нужную категорию в каталоге.</p></div><div class="step"><span class="stepnum">02</span><b>Напиши админу</b><p>Уточни наличие, детали и стоимость.</p></div><div class="step"><span class="stepnum">03</span><b>Согласуй заказ</b><p>После подтверждения получи инструкции.</p></div></div></section><section class="pay" id="order-status"><div class="statusboard-head"><h2>📦 Статусы заказов</h2><span class="tag">Порядок работы</span></div><p class="sub">Каждый заказ проходит основные этапы. Администратор сообщит тебе актуальный статус в личной переписке.</p><div class="statuslist"><div class="statusitem"><span class="statusdot"></span><b>Новый</b><small>Заявка получена</small></div><div class="statusitem"><span class="statusdot"></span><b>В обработке</b><small>Уточняем детали</small></div><div class="statusitem"><span class="statusdot"></span><b>Завершён</b><small>Заказ выполнен</small></div></div></section><section class="pay" id="referral"><h2>🎁 Реферальная программа</h2><p>Хочешь узнать, как работает реферальная программа и какие условия участия? Напиши администрации — тебе расскажут подробности.</p><div class="contact"><a class="btn primary" href="https://t.me/cvkme?text=Здравствуйте!%20Хочу%20узнать%20условия%20реферальной%20программы." target="_blank" rel="noopener">Узнать о программе ↗</a></div></section><section class="head"><h2>Частые вопросы</h2><details><summary>Как оформить заказ?</summary><p>Выбери услугу и нажми «Заказать». Откроется переписка с администрацией с подготовленным сообщением.</p></details><details><summary>Где узнать цену?</summary><p>Стоимость и наличие уточняются у администратора до оплаты.</p></details><details><summary>Как оплачивать?</summary><p>Оплата согласуется напрямую с администрацией. Сайт не принимает и не обрабатывает платежи.</p></details></section>
-<section class="pay" id="developer"><h2>🛠️ Канал разработчика <span class="soon">СКОРО</span></h2><p>Раздел готовится к запуску. Скоро здесь появится Telegram-канал разработчика и новости об обновлениях магазина.</p></section><footer>☁ Поднебесный шоп · Каталог цифровых услуг<br>Связь: @cvkme</footer></main>
+:root {
+    --bg: #0b0811;
+    --bg-soft: #110c1b;
+    --panel: #171021;
+    --panel-light: #21152f;
+    --purple: #9146e8;
+    --purple-light: #b77aff;
+    --purple-dark: #58249a;
+    --white: #f7f3fc;
+    --muted: #a99bb8;
+    --border: rgba(183,122,255,.16);
+    --success: #55d69a;
+    --danger: #ff657d;
+    --radius: 18px;
+    --shadow: 0 15px 50px rgba(0,0,0,.3);
+    --transition: .25s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scrollbar-color: #7040a5 #100b19;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 15% 0%, rgba(113,49,171,.17), transparent 38%),
+        radial-gradient(ellipse at 90% 50%, rgba(82,35,135,.10), transparent 35%),
+        var(--bg);
+    color: var(--white);
+    font-family: Inter, Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--purple-light);
+    outline-offset: 4px;
+}
+
+::selection {
+    background: var(--purple);
+    color: white;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #59327d;
+    border-radius: 20px;
+}
+
+/* BACKGROUND EFFECTS */
+
+.background-glow {
+    position: fixed;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    filter: blur(130px);
+    opacity: .13;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.glow-one {
+    background: #922cff;
+    top: -180px;
+    left: -150px;
+}
+
+.glow-two {
+    background: #5420a0;
+    right: -200px;
+    top: 45%;
+}
+
+/* PAGE LAYOUT */
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.main-content {
+    flex: 1;
+    min-height: 65vh;
+    padding: 42px 0 80px;
+}
+
+/* HEADER */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(12,8,18,.88);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.brand-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #a45bfa, #57249a);
+    box-shadow: 0 5px 25px rgba(145,70,232,.28);
+    font-size: 19px;
+    font-weight: 900;
+    color: white;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.brand-name {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.brand-caption {
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.nav-link {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 11px 13px;
+    border-radius: 10px;
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white;
+    background: rgba(145,70,232,.13);
+    border-color: var(--border);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.button {
+    min-height: 43px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 0 19px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    font-size: 13px;
+    font-weight: 750;
+    transition: var(--transition);
+}
+
+.button-primary {
+    color: white;
+    background: linear-gradient(135deg, #a45af3, #7133bd);
+    box-shadow: 0 7px 22px rgba(125,54,201,.22);
+}
+
+.button-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(145,70,232,.35);
+}
+
+.button-secondary {
+    background: rgba(255,255,255,.035);
+    border-color: var(--border);
+    color: var(--white);
+}
+
+.button-secondary:hover {
+    background: rgba(145,70,232,.13);
+    border-color: rgba(183,122,255,.4);
+}
+
+.menu-toggle {
+    display: none;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: white;
+    background: var(--panel);
+    font-size: 21px;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 85px 0 65px;
+}
+
+.hero-layout {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 14px;
+    background: rgba(145,70,232,.12);
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    color: #d7b6ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--success);
+    box-shadow: 0 0 12px var(--success);
+}
+
+.hero-title {
+    max-width: 720px;
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.04;
+    font-weight: 950;
+    letter-spacing: -3px;
+    margin-bottom: 23px;
+}
+
+.gradient-text {
+    background: linear-gradient(100deg, #c99aff, #9146e8 55%, #e0c5ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    max-width: 570px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-visual {
+    min-height: 350px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.hero-orbit {
+    width: min(320px, 80vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid rgba(183,122,255,.22);
+    display: grid;
+    place-items: center;
+    position: relative;
+    background: radial-gradient(circle, rgba(145,70,232,.16), transparent 68%);
+}
+
+.hero-orbit::before,
+.hero-orbit::after {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    border: 1px solid rgba(183,122,255,.14);
+    border-radius: 50%;
+}
+
+.hero-orbit::after {
+    inset: 48px;
+}
+
+.hero-emblem {
+    width: 145px;
+    height: 145px;
+    border-radius: 38px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #a75df4, #502083);
+    box-shadow: 0 0 85px rgba(145,70,232,.45);
+    font-size: 57px;
+    font-weight: 950;
+    transform: rotate(-8deg);
+    animation: emblem-float 5s ease-in-out infinite;
+}
+
+@keyframes emblem-float {
+    0%, 100% { transform: translateY(0) rotate(-8deg); }
+    50% { transform: translateY(-13px) rotate(-4deg); }
+}
+
+/* SECTION FOUNDATION */
+
+.section {
+    padding: 55px 0;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.section-kicker {
+    color: var(--purple-light);
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-size: clamp(27px, 4vw, 39px);
+    font-weight: 900;
+    letter-spacing: -1.2px;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 10px;
+    max-width: 600px;
+}
+
+/* FEATURE CARDS */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+}
+
+.feature-card {
+    position: relative;
+    min-height: 190px;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: linear-gradient(145deg, rgba(35,23,49,.92), rgba(19,13,28,.95));
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(183,122,255,.4);
+    box-shadow: var(--shadow);
+}
+
+.feature-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+    background: rgba(145,70,232,.16);
+    font-size: 21px;
+    margin-bottom: 19px;
+}
+
+.feature-title {
+    font-size: 17px;
+    font-weight: 850;
+    margin-bottom: 9px;
+}
+
+.feature-description {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+.footer {
+    border-top: 1px solid var(--border);
+    background: rgba(12,8,18,.65);
+    padding: 32px 0;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-copy {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.footer-links a {
+    color: var(--muted);
+    font-size: 12px;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--purple-light);
+}
+
+/* MOBILE NAVIGATION */
+
+.mobile-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 150;
+    background: rgba(0,0,0,.7);
+    backdrop-filter: blur(5px);
+}
+
+.mobile-overlay.open {
+    display: block;
+}
+
+.mobile-panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: min(330px, 86vw);
+    height: 100%;
+    padding: 25px;
+    background: #130d1c;
+    border-left: 1px solid var(--border);
+    transform: translateX(100%);
+    transition: transform .3s ease;
+}
+
+.mobile-overlay.open .mobile-panel {
+    transform: translateX(0);
+}
+
+.mobile-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.mobile-close {
+    width: 40px;
+    height: 40px;
+    color: white;
+    background: var(--panel-light);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.mobile-links {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.mobile-links a {
+    padding: 15px;
+    border-radius: 11px;
+    background: rgba(255,255,255,.025);
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.mobile-links a:hover {
+    color: white;
+    background: rgba(145,70,232,.16);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+    .navigation {
+        gap: 0;
+    }
+
+    .nav-link {
+        padding: 10px 9px;
+        font-size: 12px;
+    }
+
+    .hero-layout {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 820px) {
+    .navigation,
+    .header-actions {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: grid;
+        place-items: center;
+    }
+
+    .hero {
+        padding: 65px 0 35px;
+    }
+
+    .hero-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 270px;
+    }
+
+    .hero-orbit {
+        width: 250px;
+    }
+
+    .hero-emblem {
+        width: 115px;
+        height: 115px;
+        font-size: 45px;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .container {
+        width: min(100% - 30px, 1240px);
+    }
+
+    .header-inner {
+        min-height: 68px;
+    }
+
+    .brand-icon {
+        width: 39px;
+        height: 39px;
+    }
+
+    .brand-name {
+        font-size: 16px;
+    }
+
+    .hero-title {
+        font-size: clamp(39px, 11vw, 54px);
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .button {
+        width: 100%;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 38px 0;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<div class="app">
+
+<header class="header">
+    <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="ZYRION SMP — главная">
+            <div class="brand-icon">Z</div>
+            <div class="brand-text">
+                <span class="brand-name">ZYRION SMP</span>
+                <span class="brand-caption">Minecraft community</span>
+            </div>
+        </a>
+
+        <nav class="navigation" aria-label="Основная навигация">
+            <a class="nav-link active" href="#home">Главная</a>
+            <a class="nav-link" href="#server">Сервер</a>
+            <a class="nav-link" href="#donate">Привилегии</a>
+            <a class="nav-link" href="#news">Новости</a>
+            <a class="nav-link" href="#rules">Правила</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="button button-primary" href="#server">Играть сейчас</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Открыть меню" aria-expanded="false">
+            ☰
+        </button>
+    </div>
+</header>
+
+<div class="mobile-overlay" id="mobileOverlay">
+    <aside class="mobile-panel">
+        <div class="mobile-panel-header">
+            <strong>ZYRION SMP</strong>
+            <button class="mobile-close" id="mobileClose"
+                aria-label="Закрыть меню">×</button>
+        </div>
+        <nav class="mobile-links">
+            <a href="#home">Главная</a>
+            <a href="#server">Сервер</a>
+            <a href="#donate">Привилегии</a>
+            <a href="#news">Новости</a>
+            <a href="#rules">Правила</a>
+            <a href="#support">Поддержка</a>
+        </nav>
+    </aside>
+</div>
+
+<main class="main-content" id="home">
+
+    <section class="hero">
+        <div class="container hero-layout">
+
+            <div class="hero-content">
+                <div class="hero-label">
+                    <span class="status-dot"></span>
+                    ТВОЁ НОВОЕ ИГРОВОЕ ПРОСТРАНСТВО
+                </div>
+
+                <h1 class="hero-title">
+                    ТВОЯ ИСТОРИЯ.<br>
+                    ТВОЙ <span class="gradient-text">ZYRION.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Добро пожаловать на ZYRION SMP — место, где ты
+                    можешь строить, исследовать мир, знакомиться
+                    с игроками и создавать собственную историю.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#server" class="button button-primary">
+                        Подключиться к серверу →
+                    </a>
+                    <a href="#donate" class="button button-secondary">
+                        Посмотреть привилегии
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-orbit">
+                    <div class="hero-emblem">Z</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">ZYRION EXPERIENCE</div>
+                    <h2 class="section-title">Начни своё приключение</h2>
+                    <p class="section-description">
+                        Всё необходимое для знакомства с проектом
+                        будет собрано на одном сайте.
+                    </p>
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🌌</div>
+                    <h3 class="feature-title">Игровой мир</h3>
+                    <p class="feature-description">
+                        Исследуй мир, развивайся и создавай
+                        собственную историю на сервере.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">💜</div>
+                    <h3 class="feature-title">Привилегии</h3>
+                    <p class="feature-description">
+                        Изучи доступные игровые ранги
+                        и их возможности.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3 class="feature-title">Сообщество</h3>
+                    <p class="feature-description">
+                        Знакомься с другими игроками
+                        и участвуй в жизни проекта.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- МЕСТО ДЛЯ СЛЕДУЮЩИХ ЭТАПОВ -->
+    
+<section class="section" id="server">
+    <div class="container">
+        <div class="section-kicker">CONNECT TO ZYRION</div>
+        <h2 class="section-title">Подключение к серверу</h2>
+        <p class="section-description">
+            Выбирай свою платформу и присоединяйся к игровому миру ZYRION SMP.
+        </p>
+
+        <div class="connection-grid">
+            <article class="connection-card">
+                <div class="connection-top">
+                    <div class="connection-icon">☕</div>
+                    <div>
+                        <span class="connection-label">JAVA EDITION</span>
+                        <h3>Компьютер</h3>
+                    </div>
+                </div>
+
+                <div class="connection-field">
+                    <span>АДРЕС СЕРВЕРА</span>
+                    <strong id="javaAddress">zyrion-smp.mc.mcfreehost.com</strong>
+                    <button class="copy-button"
+                        onclick="copyServerAddress('javaAddress', this)">
+                        Копировать
+                    </button>
+                </div>
+
+                <div class="connection-info">
+                    <div>
+                        <span>Поддерживаемые версии</span>
+                        <strong>1.21.1 – 26.3</strong>
+                    </div>
+                    <div>
+                        <span>Издание</span>
+                        <strong>Java Edition</strong>
+                    </div>
+                </div>
+
+                <div class="connection-note">
+                    Открой Minecraft Java → Сетевая игра →
+                    Добавить сервер → вставь адрес.
+                </div>
+
+                <button class="button button-primary connection-copy"
+                    onclick="copyServerAddress('javaAddress', this)">
+                    Скопировать Java IP
+                </button>
+            </article>
+
+            <article class="connection-card">
+                <div class="connection-top">
+                    <div class="connection-icon">📱</div>
+                    <div>
+                        <span class="connection-label">BEDROCK EDITION</span>
+                        <h3>Телефон и другие устройства</h3>
+                    </div>
+                </div>
+
+                <div class="connection-field">
+                    <span>АДРЕС СЕРВЕРА</span>
+                    <strong id="bedrockAddress">bedrock.zyrion-smp.mc.mcfreehost.com</strong>
+                    <button class="copy-button"
+                        onclick="copyServerAddress('bedrockAddress', this)">
+                        Копировать
+                    </button>
+                </div>
+
+                <div class="connection-info">
+                    <div>
+                        <span>Поддерживаемые версии</span>
+                        <strong>1.21.40 – 1.21.70</strong>
+                    </div>
+                    <div>
+                        <span>Порт</span>
+                        <strong id="bedrockPort">47729</strong>
+                    </div>
+                </div>
+
+                <div class="connection-note">
+                    Minecraft Bedrock → Серверы → Добавить сервер.
+                    Введи адрес и порт.
+                </div>
+
+                <button class="button button-primary connection-copy"
+                    onclick="copyServerAddress('bedrockAddress', this)">
+                    Скопировать Bedrock IP
+                </button>
+            </article>
+        </div>
+
+        <div class="connection-help">
+            <div class="help-icon">?</div>
+            <div>
+                <h3>Не получается подключиться?</h3>
+                <p>
+                    Напиши администрации в Telegram.
+                    Укажи свою платформу и версию Minecraft,
+                    чтобы мы могли быстрее разобраться.
+                </p>
+                <a class="button button-secondary"
+                    href="https://t.me/CVKME?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%9D%D0%B5%20%D0%BC%D0%BE%D0%B3%D1%83%20%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20ZYRION%20SMP."
+                    target="_blank" rel="noopener noreferrer">
+                    Написать в поддержку →
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+.connection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 32px;
+}
+
+.connection-card {
+    padding: 27px;
+    background: linear-gradient(145deg, #1d1429, #110c19);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    transition: .25s ease;
+}
+
+.connection-card:hover {
+    border-color: rgba(183,122,255,.45);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.connection-top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 27px;
+}
+
+.connection-icon {
+    width: 53px;
+    height: 53px;
+    display: grid;
+    place-items: center;
+    background: rgba(145,70,232,.16);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    font-size: 24px;
+}
+
+.connection-label {
+    color: var(--purple-light);
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1.5px;
+}
+
+.connection-top h3 {
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+.connection-field {
+    padding: 17px;
+    background: rgba(0,0,0,.2);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.connection-field span {
+    width: 100%;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.connection-field strong {
+    flex: 1;
+    min-width: 180px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.copy-button {
+    padding: 9px 12px;
+    color: white;
+    background: rgba(145,70,232,.2);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.copy-button:hover {
+    background: var(--purple-dark);
+}
+
+.connection-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.connection-info div {
+    padding: 14px;
+    background: rgba(255,255,255,.025);
+    border-radius: 11px;
+}
+
+.connection-info span,
+.connection-info strong {
+    display: block;
+}
+
+.connection-info span {
+    color: var(--muted);
+    font-size: 11px;
+    margin-bottom: 7px;
+}
+
+.connection-info strong {
+    font-size: 13px;
+}
+
+.connection-note {
+    min-height: 65px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 18px 0;
+}
+
+.connection-copy {
+    width: 100%;
+}
+
+.connection-help {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    margin-top: 22px;
+    padding: 24px;
+    background: rgba(145,70,232,.08);
+    border: 1px solid var(--border);
+    border-radius: 17px;
+}
+
+.help-icon {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--purple-dark);
+    font-weight: 900;
+}
+
+.connection-help h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.connection-help p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+@media(max-width: 700px) {
+    .connection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .connection-card {
+        padding: 20px;
+    }
+
+    .connection-field strong {
+        min-width: 100%;
+    }
+
+    .connection-help {
+        padding: 18px;
+    }
+}
+</style>
+
 <script>
-const tabs=[...document.querySelectorAll('.tab')],cards=[...document.querySelectorAll('.card')],search=document.getElementById('search'),empty=document.getElementById('empty');let cat='all';
-function filter(){let q=search.value.trim().toLocaleLowerCase('ru'),n=0;cards.forEach(c=>{c.hidden=!(cat==='all'||c.dataset.cat===cat)||!c.innerText.toLocaleLowerCase('ru').includes(q);if(!c.hidden)n++});empty.style.display=n?'none':'block'}
-tabs.forEach(t=>t.addEventListener('click',()=>{cat=t.dataset.cat;tabs.forEach(x=>x.classList.toggle('active',x===t));filter()}));search.addEventListener('input',filter);
-document.querySelectorAll('.order').forEach(b=>b.addEventListener('click',()=>{let msg=encodeURIComponent('Здравствуйте! Хочу узнать условия и стоимость услуги: '+b.dataset.item+'.');window.open('https://t.me/cvkme?text='+msg,'_blank','noopener')}));
-</script></body></html>
+async function copyServerAddress(elementId, button) {
+    const element = document.getElementById(elementId);
+
+    if (!element) return;
+
+    const value = element.textContent.trim();
+    const originalText = button.textContent;
+
+    try {
+        await navigator.clipboard.writeText(value);
+        button.textContent = "Скопировано ✓";
+    } catch (error) {
+        const temporary = document.createElement("textarea");
+        temporary.value = value;
+        temporary.style.position = "fixed";
+        temporary.style.opacity = "0";
+        document.body.appendChild(temporary);
+        temporary.select();
+
+        const copied = document.execCommand("copy");
+        temporary.remove();
+
+        button.textContent = copied ? "Скопировано ✓" : "Скопируй вручную";
+    }
+
+    setTimeout(function() {
+        button.textContent = originalText;
+    }, 1800);
+}
+</script>
+
+<section class="section server-details" id="server-details">
+    <div class="container">
+
+        <div class="section-kicker">DISCOVER ZYRION</div>
+        <h2 class="section-title">Больше, чем просто Minecraft</h2>
+        <p class="section-description">
+            ZYRION SMP — игровой проект, в котором каждый игрок
+            может развивать собственную историю, исследовать мир
+            и становиться частью сообщества.
+        </p>
+
+        <div class="server-details-hero">
+            <div class="server-details-content">
+                <span class="details-tag">ZYRION SMP PROJECT</span>
+                <h3>Твой мир начинается здесь</h3>
+                <p>
+                    Подключайся к серверу, исследуй игровой мир,
+                    развивайся и создавай собственные проекты.
+                    Выбирай удобную платформу и присоединяйся
+                    к сообществу ZYRION SMP.
+                </p>
+                <a href="#server" class="button button-primary">
+                    Подключиться →
+                </a>
+            </div>
+            <div class="details-symbol">Z</div>
+        </div>
+
+        <div class="details-grid">
+
+            <article class="details-card">
+                <div class="details-card-icon">⚔️</div>
+                <span class="details-card-number">01</span>
+                <h3>Развитие</h3>
+                <p>
+                    Ставь собственные цели, исследуй возможности
+                    игрового мира и постепенно развивайся.
+                </p>
+            </article>
+
+            <article class="details-card">
+                <div class="details-card-icon">🏡</div>
+                <span class="details-card-number">02</span>
+                <h3>Строительство</h3>
+                <p>
+                    Создавай собственные постройки, территории
+                    и интересные проекты.
+                </p>
+            </article>
+
+            <article class="details-card">
+                <div class="details-card-icon">🌐</div>
+                <span class="details-card-number">03</span>
+                <h3>Две платформы</h3>
+                <p>
+                    На сайте представлены способы подключения
+                    через Java Edition и Bedrock Edition.
+                </p>
+            </article>
+
+            <article class="details-card">
+                <div class="details-card-icon">💜</div>
+                <span class="details-card-number">04</span>
+                <h3>Сообщество</h3>
+                <p>
+                    Знакомься с игроками, общайся и участвуй
+                    в жизни проекта.
+                </p>
+            </article>
+
+            <article class="details-card">
+                <div class="details-card-icon">🎖️</div>
+                <span class="details-card-number">05</span>
+                <h3>Привилегии</h3>
+                <p>
+                    Изучай каталог игровых привилегий
+                    и доступные возможности рангов.
+                </p>
+            </article>
+
+            <article class="details-card">
+                <div class="details-card-icon">🛡️</div>
+                <span class="details-card-number">06</span>
+                <h3>Правила проекта</h3>
+                <p>
+                    Знакомься с правилами и следи за новостями,
+                    чтобы оставаться в курсе событий.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="platform-overview">
+            <div class="platform-overview-heading">
+                <div>
+                    <div class="section-kicker">CROSS PLATFORM</div>
+                    <h3>Выбери свою платформу</h3>
+                </div>
+                <span class="platform-count">02 EDITIONS</span>
+            </div>
+
+            <div class="platform-overview-grid">
+
+                <div class="platform-overview-item">
+                    <div class="platform-overview-top">
+                        <span>JAVA EDITION</span>
+                        <span class="platform-mark">PC</span>
+                    </div>
+                    <h4>Java Edition</h4>
+                    <p>Подключение с компьютера.</p>
+                    <strong>1.21.1 – 26.3</strong>
+                    <span class="platform-address">
+                        zyrion-smp.mc.mcfreehost.com
+                    </span>
+                </div>
+
+                <div class="platform-overview-item">
+                    <div class="platform-overview-top">
+                        <span>BEDROCK EDITION</span>
+                        <span class="platform-mark">PE</span>
+                    </div>
+                    <h4>Bedrock Edition</h4>
+                    <p>Отдельный адрес и порт подключения.</p>
+                    <strong>1.21.40 – 1.21.70</strong>
+                    <span class="platform-address">
+                        bedrock.zyrion-smp.mc.mcfreehost.com
+                    </span>
+                    <span class="platform-port">Порт: 47729</span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="details-bottom">
+            <div>
+                <span>YOUR ADVENTURE STARTS HERE</span>
+                <h3>Увидимся на ZYRION SMP</h3>
+            </div>
+            <a href="#server" class="button button-primary">
+                Как подключиться →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<style>
+.server-details {
+    position: relative;
+}
+
+.server-details-hero {
+    position: relative;
+    min-height: 290px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    overflow: hidden;
+    margin-top: 30px;
+    padding: 38px;
+    border-radius: 22px;
+    border: 1px solid rgba(183,122,255,.25);
+    background:
+        radial-gradient(
+            circle at 85% 50%,
+            rgba(145,70,232,.28),
+            transparent 38%
+        ),
+        linear-gradient(120deg, #211431, #130d1d);
+}
+
+.server-details-content {
+    position: relative;
+    z-index: 2;
+    max-width: 610px;
+}
+
+.details-tag {
+    display: inline-block;
+    padding: 8px 12px;
+    color: #d7b6ff;
+    background: rgba(145,70,232,.16);
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1.5px;
+    margin-bottom: 19px;
+}
+
+.server-details-content h3 {
+    font-size: clamp(27px, 4vw, 42px);
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.server-details-content p {
+    max-width: 550px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 23px;
+}
+
+.details-symbol {
+    flex-shrink: 0;
+    width: 185px;
+    height: 185px;
+    display: grid;
+    place-items: center;
+    border-radius: 45px;
+    border: 1px solid rgba(183,122,255,.3);
+    background: linear-gradient(145deg, #a45af3, #502083);
+    box-shadow: 0 0 80px rgba(145,70,232,.25);
+    font-size: 85px;
+    font-weight: 950;
+    transform: rotate(7deg);
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.details-card {
+    position: relative;
+    min-height: 215px;
+    overflow: hidden;
+    padding: 23px;
+    background: linear-gradient(145deg, #1d1429, #120d1b);
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    transition: .25s ease;
+}
+
+.details-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(183,122,255,.45);
+    box-shadow: var(--shadow);
+}
+
+.details-card-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: rgba(145,70,232,.16);
+    border-radius: 13px;
+    font-size: 21px;
+    margin-bottom: 17px;
+}
+
+.details-card-number {
+    position: absolute;
+    top: 24px;
+    right: 22px;
+    color: rgba(183,122,255,.3);
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.details-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.details-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.platform-overview {
+    margin-top: 45px;
+    padding: 27px;
+    background: rgba(24,16,34,.85);
+    border: 1px solid var(--border);
+    border-radius: 19px;
+}
+
+.platform-overview-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.platform-overview-heading h3 {
+    font-size: 23px;
+}
+
+.platform-count {
+    color: var(--purple-light);
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1px;
+}
+
+.platform-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.platform-overview-item {
+    padding: 22px;
+    background: rgba(0,0,0,.18);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.platform-overview-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--purple-light);
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.platform-mark {
+    padding: 7px 10px;
+    background: rgba(145,70,232,.2);
+    border-radius: 8px;
+}
+
+.platform-overview-item h4 {
+    font-size: 19px;
+    margin-bottom: 9px;
+}
+
+.platform-overview-item p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.platform-overview-item strong {
+    display: block;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.platform-address {
+    display: block;
+    color: #c9a5f2;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+.platform-port {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+.details-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 24px;
+    padding: 26px;
+    border-radius: 17px;
+    border: 1px solid var(--border);
+    background: linear-gradient(
+        100deg,
+        rgba(145,70,232,.16),
+        rgba(24,16,34,.8)
+    );
+}
+
+.details-bottom span {
+    display: block;
+    color: var(--purple-light);
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1.4px;
+    margin-bottom: 8px;
+}
+
+.details-bottom h3 {
+    font-size: 20px;
+}
+
+@media(max-width: 800px) {
+    .details-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .details-symbol {
+        width: 135px;
+        height: 135px;
+        font-size: 60px;
+    }
+}
+
+@media(max-width: 560px) {
+    .server-details-hero {
+        padding: 25px;
+    }
+
+    .details-symbol {
+        display: none;
+    }
+
+    .details-grid,
+    .platform-overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .platform-overview {
+        padding: 19px;
+    }
+
+    .platform-overview-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .details-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+</style>
+  
+<section class="section rank-shop" id="donate">
+    <div class="container">
+        <div class="section-kicker">ZYRION SMP / DONATE</div>
+        <h2 class="section-title">Привилегии сервера</h2>
+        <p class="section-description">
+            Выбери свой ранг и открой новые возможности на ZYRION SMP.
+        </p>
+
+        <div class="rank-shop-banner">
+            <div>
+                <span class="rank-banner-label">YOUR STATUS. YOUR CHOICE.</span>
+                <h3>Твой путь начинается здесь</h3>
+                <p>Выбирай привилегию и обращайся к администрации для оформления покупки.</p>
+            </div>
+            <div class="rank-banner-symbol">ZYRION</div>
+        </div>
+
+        <div class="rank-grid">
+
+            <article class="rank-card">
+                <div class="rank-card-top"><span>01 / 09</span><span>START</span></div>
+                <div class="rank-emblem">F</div>
+                <h3>FLUGA</h3>
+                <p class="rank-subtitle">Первый шаг</p>
+                <div class="rank-price">50 ₽</div>
+                <p class="rank-description">Начальная платная привилегия сервера.</p>
+                <button class="rank-buy-button" onclick="zyrionBuyRank('FLUGA', 50)">Купить FLUGA →</button>
+            </article>
+
+            <article class="rank-card">
+                <div class="rank-card-top"><span>02 / 09</span><span>RANK</span></div>
+                <div class="rank-emblem">F</div>
+                <h3>FAVORITE</h3>
+                <p class="rank-subtitle">Особый статус</p>
+                <div class="rank-price">75 ₽</div>
+                <p class="rank-description">Привилегия ZYRION SMP.</p>
+                <button class="rank-buy-button" onclick="zyrionBuyRank('FAVORITE', 75)">Купить FAVORITE →</button>
+            </article>
+
+            <article class="rank-card">
+                <div class="rank-card-top"><span>03 / 09</span><span>RANK</span></div>
+                <div class="rank-emblem">P</div>
+                <h3>PREMIUM</h3>
+                <p class="rank-subtitle">Новый уровень</p>
+                <div class="rank-price">125 ₽</div>
+                <p class="rank-description">Привилегия ZYRION SMP.</p>
+                <button class="rank-buy-button" onclick="zyrionBuyRank('PREMIUM', 125)">Купить PREMIUM →</button>
+            </article>
+
+            <article class="rank-card">
+                <div class="rank-card-top"><span>04 / 09</span><span>RANK</span></div>
+                <div class="rank-emblem">E</div>
+                <h3>ELITE</h3>
+                <p class="rank-subtitle">Выше привычного</p>
+                <div class="rank-price">200 ₽</div>
+                <p class="rank-description">Привилегия ZYRION SMP.</p>
+                <button class="rank-buy-button" onclick="zyrionBuyRank('ELITE', 200)">Купить ELITE →</button>
+            </article>
+
+            <article class="rank-card">
+                <div class="rank-card-top"><span>05 / 09</span><span>RANK</span></div>
+                <div class="rank-emblem">P</div>
+                <h3>PHOENIX</h3>
+                <p class="rank-subtitle">Сила и характер</p>
+                <div class="rank-price">275 ₽</div>
+                <p class="rank-description">Привилегия ZYRION SMP.</p>
+                <button class="rank-buy-button" onclick="zyrionBuyRank('PHOENIX', 275)">Купить PHOENIX →</button>
+            </article>
+
+            <article class="rank-card">
+                <div class="rank-card-top"><span>06 / 09</span><span>RANK</span></div>
+                <div class="rank-emblem">S</div>
+                <h3>SANTA</h3>
+                <p class="rank-subtitle">Особая атмосфера</p>
+                <div class="rank-price">350 ₽</div>
+                <p class="rank-description">Привилегия ZYRION SMP.</p>
+                <button class="rank-buy-button" onclick="zyrionBuyRank('SANTA', 350)">Купить SANTA →</button>
+            </article>
+
+            <article class="rank-card">
+                <div class="rank-card-top"><span>07 / 09</span><span>RANK</span></div>
+                <div class="rank-emblem">F</div>
+                <h3>FEMBOY</h3>
+                <p class="rank-subtitle">Выделяйся среди игроков</p>
+                <div class="rank-price">450 ₽</div>
+                <p class="rank-description">Привилегия ZYRION SMP.</p>
+                <button class="rank-buy-button" onclick="zyrionBuyRank('FEMBOY', 450)">Купить FEMBOY →</button>
+            </article>
+
+            <article class="rank-card rank-card-featured">
+                <div class="rank-card-top"><span>08 / 09</span><span>ADVANCED</span></div>
+                <div class="rank-emblem">K</div>
+                <h3>KAISER</h3>
+                <p class="rank-subtitle">Высокий статус</p>
+                <div class="rank-price">550 ₽</div>
+                <p class="rank-description">Продвинутая привилегия ZYRION SMP.</p>
+                <button class="rank-buy-button" onclick="zyrionBuyRank('KAISER', 550)">Купить KAISER →</button>
+            </article>
+
+            <article class="rank-card rank-card-zyrion">
+                <div class="rank-card-top"><span>09 / 09</span><span>TOP RANK</span></div>
+                <div class="rank-emblem">Z</div>
+                <h3>ZYRION</h3>
+                <p class="rank-subtitle">Максимальный статус</p>
+                <div class="rank-price">900 ₽</div>
+                <p class="rank-description">Высшая привилегия проекта.</p>
+                <button class="rank-buy-button" onclick="zyrionBuyRank('ZYRION', 900)">Купить ZYRION →</button>
+            </article>
+
+        </div>
+
+        <div class="rank-payment-panel">
+            <div>
+                <span class="rank-banner-label">PAYMENT METHODS</span>
+                <h3>Способы оплаты</h3>
+                <p>Оформление покупки проводится через администрацию.</p>
+            </div>
+            <div class="rank-payment-methods">
+                <div class="rank-payment-item">
+                    <strong>Telegram Stars</strong>
+                    <span>@CVKME</span>
+                </div>
+                <div class="rank-payment-item">
+                    <strong>СБП</strong>
+                    <span>Скоро</span>
+                </div>
+                <div class="rank-payment-item">
+                    <strong>Банковские карты</strong>
+                    <span>Скоро</span>
+                </div>
+            </div>
+        </div>
+
+        <p class="rank-shop-note">
+            После обращения администрация уточнит способ оплаты и выдачу привилегии.
+            Нажатие кнопки не означает автоматическую оплату или выдачу ранга.
+        </p>
+    </div>
+</section>
+
+<style>
+.rank-shop {
+    position: relative;
+    overflow: hidden;
+}
+
+.rank-shop-banner,
+.rank-payment-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 30px;
+    margin: 30px 0;
+    border: 1px solid rgba(160, 105, 255, .28);
+    border-radius: 22px;
+    background: linear-gradient(120deg, rgba(91, 42, 150, .25), rgba(20, 18, 31, .9));
+}
+
+.rank-banner-label {
+    display: inline-block;
+    color: #b995ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.rank-shop-banner h3,
+.rank-payment-panel h3 {
+    margin: 10px 0;
+    font-size: 25px;
+}
+
+.rank-shop-banner p,
+.rank-payment-panel p {
+    color: #aaa5b8;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.rank-banner-symbol {
+    color: rgba(193, 156, 255, .25);
+    font-size: clamp(30px, 6vw, 65px);
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+.rank-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.rank-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid rgba(160, 130, 210, .2);
+    border-radius: 20px;
+    background: linear-gradient(150deg, #1b1826, #100f17);
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.rank-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(177, 126, 255, .7);
+    box-shadow: 0 12px 35px rgba(95, 42, 160, .15);
+}
+
+.rank-card-top {
+    display: flex;
+    justify-content: space-between;
+    color: #8f899d;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.rank-emblem {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    margin: 25px 0 15px;
+    border: 1px solid rgba(190, 150, 255, .5);
+    border-radius: 17px;
+    background: linear-gradient(145deg, #65409b, #241936);
+    color: white;
+    font-size: 27px;
+    font-weight: 900;
+    box-shadow: 0 8px 25px rgba(116, 65, 180, .2);
+}
+
+.rank-card h3 {
+    margin: 0;
+    color: #f4f0fa;
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+.rank-subtitle {
+    margin: 7px 0 15px;
+    color: #a9a2b5;
+    font-size: 13px;
+}
+
+.rank-price {
+    margin: 5px 0 15px;
+    color: #c9a8ff;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.rank-description {
+    min-height: 75px;
+    margin-bottom: 20px;
+    color: #9993a5;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.rank-description p {
+    margin: 0 0 5px;
+}
+
+.rank-buy-button {
+    width: 100%;
+    margin-top: auto;
+    padding: 13px 12px;
+    border: 1px solid rgba(190, 145, 255, .4);
+    border-radius: 11px;
+    background: linear-gradient(110deg, #7445ae, #49266f);
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: filter .2s ease, transform .2s ease;
+}
+
+.rank-buy-button:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+}
+
+.rank-card-featured {
+    border-color: rgba(184, 139, 255, .55);
+    background: linear-gradient(145deg, #292039, #14111d);
+}
+
+.rank-card-zyrion {
+    border-color: rgba(207, 176, 255, .75);
+    background: linear-gradient(145deg, #35234c, #17121f);
+}
+
+.rank-payment-panel {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.rank-payment-methods {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.rank-payment-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 17px;
+    border: 1px solid rgba(170, 135, 220, .2);
+    border-radius: 13px;
+    background: rgba(10, 9, 16, .5);
+}
+
+.rank-payment-item strong {
+    color: #eee7fa;
+    font-size: 14px;
+}
+
+.rank-payment-item span {
+    color: #ad91d7;
+    font-size: 12px;
+}
+
+.rank-shop-note {
+    color: #827b8d;
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+    margin-top: 20px;
+}
+
+@media (max-width: 900px) {
+    .rank-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .rank-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rank-shop-banner {
+        padding: 22px;
+    }
+
+    .rank-banner-symbol {
+        display: none;
+    }
+
+    .rank-payment-methods {
+        grid-template-columns: 1fr;
+    }
+
+    .rank-card {
+        padding: 21px;
+    }
+}
+</style>
+
+<script>
+function zyrionBuyRank(rankName, price) {
+    const message =
+        "Привет! Хочу купить привилегию " + rankName +
+        " на сервере ZYRION SMP за " + price +
+        " ₽. Подскажи, пожалуйста, как оплатить.";
+
+    const telegramUrl =
+        "https://t.me/CVKME?text=" + encodeURIComponent(message);
+
+    window.open(telegramUrl, "_blank", "noopener,noreferrer");
+}
+</script>
+
+<section class="section rank-details-section" id="rank-details">
+    <div class="container">
+        <div class="section-kicker">ZYRION SMP / RANK GUIDE</div>
+        <h2 class="section-title">Подробнее о привилегиях</h2>
+        <p class="section-description">
+            Выбери ранг, чтобы посмотреть его информацию и стоимость.
+        </p>
+
+        <div class="rank-details-layout">
+            <div class="rank-details-list" id="rankDetailsList">
+                <button class="rank-detail-select active" data-rank="FLUGA">
+                    <span>01</span><strong>FLUGA</strong><b>50 ₽</b>
+                </button>
+                <button class="rank-detail-select" data-rank="FAVORITE">
+                    <span>02</span><strong>FAVORITE</strong><b>75 ₽</b>
+                </button>
+                <button class="rank-detail-select" data-rank="PREMIUM">
+                    <span>03</span><strong>PREMIUM</strong><b>125 ₽</b>
+                </button>
+                <button class="rank-detail-select" data-rank="ELITE">
+                    <span>04</span><strong>ELITE</strong><b>200 ₽</b>
+                </button>
+                <button class="rank-detail-select" data-rank="PHOENIX">
+                    <span>05</span><strong>PHOENIX</strong><b>275 ₽</b>
+                </button>
+                <button class="rank-detail-select" data-rank="SANTA">
+                    <span>06</span><strong>SANTA</strong><b>350 ₽</b>
+                </button>
+                <button class="rank-detail-select" data-rank="FEMBOY">
+                    <span>07</span><strong>FEMBOY</strong><b>450 ₽</b>
+                </button>
+                <button class="rank-detail-select" data-rank="KAISER">
+                    <span>08</span><strong>KAISER</strong><b>550 ₽</b>
+                </button>
+                <button class="rank-detail-select" data-rank="ZYRION">
+                    <span>09</span><strong>ZYRION</strong><b>900 ₽</b>
+                </button>
+            </div>
+
+            <div class="rank-detail-view" aria-live="polite">
+                <div class="rank-detail-view-top">
+                    <span id="rankDetailNumber">01 / 09</span>
+                    <span class="rank-detail-label">ZYRION PRIVILEGE</span>
+                </div>
+
+                <div class="rank-detail-emblem" id="rankDetailEmblem">F</div>
+                <div class="rank-detail-overline">SELECTED PRIVILEGE</div>
+                <h3 id="rankDetailName">FLUGA</h3>
+                <p class="rank-detail-subtitle" id="rankDetailSubtitle">
+                    Первый шаг в мире ZYRION SMP
+                </p>
+
+                <div class="rank-detail-price" id="rankDetailPrice">50 ₽</div>
+
+                <div class="rank-detail-divider"></div>
+
+                <h4>Информация о привилегии</h4>
+                <p class="rank-detail-description" id="rankDetailDescription">
+                    Начальная платная привилегия сервера ZYRION SMP.
+                    Полный список возможностей сохраняется согласно
+                    действующему описанию ранга на сервере.
+                </p>
+
+                <div class="rank-detail-info">
+                    <div>
+                        <span>Проект</span>
+                        <strong>ZYRION SMP</strong>
+                    </div>
+                    <div>
+                        <span>Стоимость</span>
+                        <strong id="rankDetailPriceSmall">50 ₽</strong>
+                    </div>
+                    <div>
+                        <span>Оформление</span>
+                        <strong>Через Telegram</strong>
+                    </div>
+                </div>
+
+                <button class="rank-detail-buy" id="rankDetailBuy">
+                    Оформить покупку →
+                </button>
+                <p class="rank-detail-footnote">
+                    Нажатие кнопки откроет переписку с администрацией.
+                    Оплата и выдача ранга подтверждаются отдельно.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+.rank-details-section {
+    overflow: hidden;
+}
+
+.rank-details-layout {
+    display: grid;
+    grid-template-columns: minmax(220px, .8fr) minmax(0, 1.5fr);
+    gap: 22px;
+    margin-top: 32px;
+    align-items: stretch;
+}
+
+.rank-details-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.rank-detail-select {
+    display: grid;
+    grid-template-columns: 34px 1fr auto;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid rgba(165, 130, 210, .17);
+    border-radius: 13px;
+    background: #17141f;
+    color: #f2edf9;
+    text-align: left;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.rank-detail-select:hover,
+.rank-detail-select.active {
+    border-color: #9866d4;
+    background: linear-gradient(100deg, #30213f, #1b1725);
+}
+
+.rank-detail-select span {
+    color: #82758f;
+    font-size: 11px;
+}
+
+.rank-detail-select strong {
+    font-size: 13px;
+    letter-spacing: .5px;
+}
+
+.rank-detail-select b {
+    color: #c5a2fa;
+    font-size: 13px;
+}
+
+.rank-detail-view {
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid rgba(172, 130, 230, .3);
+    border-radius: 22px;
+    background:
+        radial-gradient(circle at 90% 5%, rgba(119, 70, 174, .2), transparent 35%),
+        linear-gradient(145deg, #211a2c, #121018);
+}
+
+.rank-detail-view-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #a69bb5;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.rank-detail-label {
+    color: #b995ed;
+}
+
+.rank-detail-emblem {
+    display: grid;
+    place-items: center;
+    width: 76px;
+    height: 76px;
+    margin: 30px 0 20px;
+    border: 1px solid rgba(195, 155, 255, .6);
+    border-radius: 22px;
+    background: linear-gradient(145deg, #8053b6, #30203f);
+    color: white;
+    font-size: 37px;
+    font-weight: 900;
+    box-shadow: 0 12px 35px rgba(107, 62, 158, .25);
+}
+
+.rank-detail-overline {
+    color: #a78acb;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.rank-detail-view h3 {
+    margin: 8px 0;
+    color: #f6f0ff;
+    font-size: clamp(28px, 5vw, 42px);
+    letter-spacing: 1px;
+}
+
+.rank-detail-subtitle {
+    color: #aaa1b7;
+    font-size: 14px;
+}
+
+.rank-detail-price {
+    margin-top: 23px;
+    color: #d0b0ff;
+    font-size: 34px;
+    font-weight: 900;
+}
+
+.rank-detail-divider {
+    height: 1px;
+    margin: 24px 0;
+    background: rgba(185, 150, 220, .2);
+}
+
+.rank-detail-view h4 {
+    margin: 0 0 12px;
+    color: #eee6f8;
+    font-size: 16px;
+}
+
+.rank-detail-description {
+    color: #aaa2b4;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.rank-detail-info {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 23px 0;
+}
+
+.rank-detail-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 13px;
+    border: 1px solid rgba(180, 140, 220, .16);
+    border-radius: 11px;
+    background: rgba(10, 9, 15, .35);
+}
+
+.rank-detail-info span {
+    color: #8e849b;
+    font-size: 10px;
+}
+
+.rank-detail-info strong {
+    color: #e9ddf8;
+    font-size: 12px;
+}
+
+.rank-detail-buy {
+    width: 100%;
+    padding: 15px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(100deg, #8150bb, #512c7d);
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: filter .2s ease;
+}
+
+.rank-detail-buy:hover {
+    filter: brightness(1.2);
+}
+
+.rank-detail-footnote {
+    margin: 13px 0 0;
+    color: #80788a;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+@media (max-width: 720px) {
+    .rank-details-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .rank-details-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rank-detail-select {
+        grid-template-columns: 23px 1fr;
+        padding: 12px;
+    }
+
+    .rank-detail-select b {
+        grid-column: 2;
+    }
+
+    .rank-detail-view {
+        padding: 22px;
+    }
+
+    .rank-detail-info {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+<script>
+(function () {
+    const ranks = {
+        FLUGA: {
+            number: "01 / 09",
+            price: 50,
+            emblem: "F",
+            subtitle: "Первый шаг в мире ZYRION SMP",
+            description: "Начальная платная привилегия сервера ZYRION SMP. Полный список возможностей сохраняется согласно действующему описанию ранга на сервере."
+        },
+        FAVORITE: {
+            number: "02 / 09",
+            price: 75,
+            emblem: "F",
+            subtitle: "Особый статус",
+            description: "Привилегия FAVORITE. Подробные возможности отображаются согласно настройкам ранга на сервере."
+        },
+        PREMIUM: {
+            number: "03 / 09",
+            price: 125,
+            emblem: "P",
+            subtitle: "Новый уровень",
+            description: "Привилегия PREMIUM. Подробные возможности отображаются согласно настройкам ранга на сервере."
+        },
+        ELITE: {
+            number: "04 / 09",
+            price: 200,
+            emblem: "E",
+            subtitle: "Выше привычного",
+            description: "Привилегия ELITE. Подробные возможности отображаются согласно настройкам ранга на сервере."
+        },
+        PHOENIX: {
+            number: "05 / 09",
+            price: 275,
+            emblem: "P",
+            subtitle: "Сила и характер",
+            description: "Привилегия PHOENIX. Подробные возможности отображаются согласно настройкам ранга на сервере."
+        },
+        SANTA: {
+            number: "06 / 09",
+            price: 350,
+            emblem: "S",
+            subtitle: "Особая атмосфера",
+            description: "Привилегия SANTA. Подробные возможности отображаются согласно настройкам ранга на сервере."
+        },
+        FEMBOY: {
+            number: "07 / 09",
+            price: 450,
+            emblem: "F",
+            subtitle: "Выделяйся среди игроков",
+            description: "Привилегия FEMBOY. Подробные возможности отображаются согласно настройкам ранга на сервере."
+        },
+        KAISER: {
+            number: "08 / 09",
+            price: 550,
+            emblem: "K",
+            subtitle: "Высокий статус",
+            description: "Привилегия KAISER. Подробные возможности отображаются согласно настройкам ранга на сервере."
+        },
+        ZYRION: {
+            number: "09 / 09",
+            price: 900,
+            emblem: "Z",
+            subtitle: "Максимальный статус",
+            description: "Высшая привилегия проекта ZYRION SMP."
+        }
+    };
+
+    const list = document.getElementById("rankDetailsList");
+    if (!list) return;
+
+    const name = document.getElementById("rankDetailName");
+    const number = document.getElementById("rankDetailNumber");
+    const emblem = document.getElementById("rankDetailEmblem");
+    const subtitle = document.getElementById("rankDetailSubtitle");
+    const description = document.getElementById("rankDetailDescription");
+    const price = document.getElementById("rankDetailPrice");
+    const smallPrice = document.getElementById("rankDetailPriceSmall");
+    const buy = document.getElementById("rankDetailBuy");
+
+    let selectedRank = "FLUGA";
+
+    function selectRank(rankName) {
+        const rank = ranks[rankName];
+        if (!rank) return;
+
+        selectedRank = rankName;
+
+        name.textContent = rankName;
+        number.textContent = rank.number;
+        emblem.textContent = rank.emblem;
+        subtitle.textContent = rank.subtitle;
+        description.textContent = rank.description;
+        price.textContent = rank.price + " ₽";
+        smallPrice.textContent = rank.price + " ₽";
+
+        list.querySelectorAll(".rank-detail-select").forEach(button => {
+            button.classList.toggle(
+                "active",
+                button.dataset.rank === rankName
+            );
+        });
+    }
+
+    list.addEventListener("click", function (event) {
+        const button = event.target.closest("[data-rank]");
+        if (!button) return;
+        selectRank(button.dataset.rank);
+    });
+
+    buy.addEventListener("click", function () {
+        const rank = ranks[selectedRank];
+        const message =
+            "Привет! Хочу купить привилегию " + selectedRank +
+            " на сервере ZYRION SMP за " + rank.price +
+            " ₽. Подскажи, пожалуйста, как оплатить.";
+
+        window.open(
+            "https://t.me/CVKME?text=" + encodeURIComponent(message),
+            "_blank",
+            "noopener,noreferrer"
+        );
+    });
+
+    selectRank("FLUGA");
+})();
+</script>
+
+<section class="section zyrion-checkout" id="checkout">
+    <div class="container">
+        <div class="section-kicker">ZYRION SMP / CHECKOUT</div>
+        <h2 class="section-title">Оформление покупки</h2>
+        <p class="section-description">
+            Подготовь заявку на выбранную привилегию.
+        </p>
+
+        <div class="checkout-layout">
+            <div class="checkout-form-card">
+                <div class="checkout-heading">
+                    <span class="checkout-step">01</span>
+                    <div>
+                        <h3>Данные заказа</h3>
+                        <p>Заполни информацию для администрации.</p>
+                    </div>
+                </div>
+
+                <label class="checkout-label" for="zyrionRank">
+                    Выбери привилегию
+                </label>
+                <select id="zyrionRank" class="checkout-input">
+                    <option value="FLUGA">FLUGA — 50 ₽</option>
+                    <option value="FAVORITE">FAVORITE — 75 ₽</option>
+                    <option value="PREMIUM">PREMIUM — 125 ₽</option>
+                    <option value="ELITE">ELITE — 200 ₽</option>
+                    <option value="PHOENIX">PHOENIX — 275 ₽</option>
+                    <option value="SANTA">SANTA — 350 ₽</option>
+                    <option value="FEMBOY">FEMBOY — 450 ₽</option>
+                    <option value="KAISER">KAISER — 550 ₽</option>
+                    <option value="ZYRION">ZYRION — 900 ₽</option>
+                </select>
+
+                <label class="checkout-label" for="zyrionNickname">
+                    Твой игровой ник
+                </label>
+                <input
+                    id="zyrionNickname"
+                    class="checkout-input"
+                    type="text"
+                    maxlength="32"
+                    placeholder="Например, Player123"
+                    autocomplete="off"
+                >
+
+                <label class="checkout-label" for="zyrionPlatform">
+                    Версия игры
+                </label>
+                <select id="zyrionPlatform" class="checkout-input">
+                    <option value="Java Edition">Java Edition</option>
+                    <option value="Bedrock Edition">Bedrock Edition</option>
+                </select>
+
+                <label class="checkout-label" for="zyrionComment">
+                    Комментарий (необязательно)
+                </label>
+                <textarea
+                    id="zyrionComment"
+                    class="checkout-input checkout-textarea"
+                    maxlength="300"
+                    placeholder="Дополнительная информация..."
+                ></textarea>
+
+                <button
+                    type="button"
+                    class="checkout-submit"
+                    id="zyrionCheckoutSubmit"
+                >
+                    Перейти к оформлению в Telegram →
+                </button>
+
+                <p class="checkout-disclaimer">
+                    Это заявка, а не автоматическая оплата.
+                    Администрация подтвердит стоимость и способ оплаты
+                    в переписке.
+                </p>
+                <p class="checkout-error" id="zyrionCheckoutError"
+                   role="alert" aria-live="polite"></p>
+            </div>
+
+            <aside class="checkout-summary">
+                <div class="checkout-summary-top">
+                    <span>YOUR ORDER</span>
+                    <span class="checkout-live-dot"></span>
+                </div>
+
+                <div class="checkout-product-icon">Z</div>
+                <div class="checkout-summary-caption">ZYRION SMP</div>
+                <h3 id="zyrionSummaryRank">FLUGA</h3>
+                <p class="checkout-summary-description">
+                    Игровая привилегия сервера
+                </p>
+
+                <div class="checkout-summary-line"></div>
+
+                <div class="checkout-summary-row">
+                    <span>Выбранный ранг</span>
+                    <strong id="zyrionSummaryName">FLUGA</strong>
+                </div>
+                <div class="checkout-summary-row">
+                    <span>Стоимость</span>
+                    <strong id="zyrionSummaryPrice">50 ₽</strong>
+                </div>
+
+                <div class="checkout-summary-total">
+                    <span>Итого</span>
+                    <strong id="zyrionSummaryTotal">50 ₽</strong>
+                </div>
+
+                <div class="checkout-secure-note">
+                    <span>◆</span>
+                    <p>Заявка отправляется напрямую администрации ZYRION SMP.</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<style>
+.zyrion-checkout {
+    overflow: hidden;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(280px, .7fr);
+    gap: 22px;
+    margin-top: 30px;
+    align-items: start;
+}
+
+.checkout-form-card,
+.checkout-summary {
+    min-width: 0;
+    padding: 27px;
+    border: 1px solid rgba(170, 130, 220, .22);
+    border-radius: 20px;
+    background: linear-gradient(145deg, #201a2b, #121018);
+}
+
+.checkout-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.checkout-step {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border: 1px solid rgba(180, 140, 240, .4);
+    border-radius: 13px;
+    background: #38254f;
+    color: #d6baff;
+    font-weight: 900;
+}
+
+.checkout-heading h3 {
+    margin: 0 0 5px;
+    color: #f3edf9;
+    font-size: 19px;
+}
+
+.checkout-heading p {
+    margin: 0;
+    color: #968da1;
+    font-size: 12px;
+}
+
+.checkout-label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #c8bed4;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.checkout-input {
+    display: block;
+    width: 100%;
+    min-height: 47px;
+    padding: 12px 14px;
+    border: 1px solid rgba(160, 130, 200, .25);
+    border-radius: 11px;
+    outline: none;
+    background: #100e17;
+    color: #f0eafa;
+    font: inherit;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.checkout-input:focus {
+    border-color: #a77bdf;
+    box-shadow: 0 0 0 3px rgba(155, 100, 220, .12);
+}
+
+.checkout-input option {
+    background: #17131f;
+    color: white;
+}
+
+.checkout-textarea {
+    min-height: 95px;
+    resize: vertical;
+}
+
+.checkout-submit {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(105deg, #8551bd, #512b7e);
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: filter .2s ease, transform .2s ease;
+}
+
+.checkout-submit:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+.checkout-disclaimer {
+    margin: 13px 0 0;
+    color: #898092;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.checkout-error {
+    min-height: 15px;
+    margin: 10px 0 0;
+    color: #ff9b9b;
+    font-size: 12px;
+}
+
+.checkout-summary {
+    position: sticky;
+    top: 20px;
+    background:
+        radial-gradient(circle at 85% 5%, rgba(125, 75, 180, .2), transparent 40%),
+        linear-gradient(145deg, #251c32, #121018);
+}
+
+.checkout-summary-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #b99cdb;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.checkout-live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #b58be9;
+    box-shadow: 0 0 12px rgba(181, 139, 233, .8);
+}
+
+.checkout-product-icon {
+    display: grid;
+    place-items: center;
+    width: 66px;
+    height: 66px;
+    margin: 30px 0 18px;
+    border: 1px solid rgba(195, 155, 255, .5);
+    border-radius: 19px;
+    background: linear-gradient(140deg, #8050b4, #342044);
+    color: white;
+    font-size: 34px;
+    font-weight: 900;
+}
+
+.checkout-summary-caption {
+    color: #a58dbf;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.checkout-summary h3 {
+    margin: 9px 0;
+    color: white;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+.checkout-summary-description {
+    color: #a39aaa;
+    font-size: 12px;
+}
+
+.checkout-summary-line {
+    height: 1px;
+    margin: 24px 0;
+    background: rgba(180, 145, 220, .2);
+}
+
+.checkout-summary-row,
+.checkout-summary-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 17px 0;
+    font-size: 12px;
+}
+
+.checkout-summary-row span,
+.checkout-summary-total span {
+    color: #a49aaf;
+}
+
+.checkout-summary-row strong {
+    color: #eee6f7;
+}
+
+.checkout-summary-total {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(180, 145, 220, .2);
+}
+
+.checkout-summary-total strong {
+    color: #d2b1ff;
+    font-size: 25px;
+}
+
+.checkout-secure-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 27px;
+    padding: 13px;
+    border: 1px solid rgba(170, 130, 220, .18);
+    border-radius: 11px;
+    background: rgba(10, 9, 16, .35);
+}
+
+.checkout-secure-note span {
+    color: #c39afa;
+}
+
+.checkout-secure-note p {
+    margin: 0;
+    color: #aaa0b6;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-summary {
+        position: static;
+    }
+
+    .checkout-form-card,
+    .checkout-summary {
+        padding: 21px;
+    }
+}
+</style>
+
+<script>
+(function () {
+    const prices = {
+        FLUGA: 50,
+        FAVORITE: 75,
+        PREMIUM: 125,
+        ELITE: 200,
+        PHOENIX: 275,
+        SANTA: 350,
+        FEMBOY: 450,
+        KAISER: 550,
+        ZYRION: 900
+    };
+
+    const rankSelect = document.getElementById("zyrionRank");
+    const nickname = document.getElementById("zyrionNickname");
+    const platform = document.getElementById("zyrionPlatform");
+    const comment = document.getElementById("zyrionComment");
+    const error = document.getElementById("zyrionCheckoutError");
+    const submit = document.getElementById("zyrionCheckoutSubmit");
+
+    if (!rankSelect || !nickname || !submit) return;
+
+    const summaryRank = document.getElementById("zyrionSummaryRank");
+    const summaryName = document.getElementById("zyrionSummaryName");
+    const summaryPrice = document.getElementById("zyrionSummaryPrice");
+    const summaryTotal = document.getElementById("zyrionSummaryTotal");
+
+    function updateCheckoutSummary() {
+        const rank = rankSelect.value;
+        const price = prices[rank];
+
+        summaryRank.textContent = rank;
+        summaryName.textContent = rank;
+        summaryPrice.textContent = price + " ₽";
+        summaryTotal.textContent = price + " ₽";
+    }
+
+    rankSelect.addEventListener("change", updateCheckoutSummary);
+
+    submit.addEventListener("click", function () {
+        const rank = rankSelect.value;
+        const price = prices[rank];
+        const playerName = nickname.value.trim();
+
+        error.textContent = "";
+
+        if (!playerName) {
+            error.textContent = "Укажи свой игровой ник.";
+            nickname.focus();
+            return;
+        }
+
+        if (!/^[a-zA-Z0-9_]{1,32}$/.test(playerName)) {
+            error.textContent =
+                "Ник должен содержать только латинские буквы, цифры и _.";
+            nickname.focus();
+            return;
+        }
+
+        const message = [
+            "Привет! Хочу оформить покупку на ZYRION SMP.",
+            "",
+            "Привилегия: " + rank,
+            "Стоимость: " + price + " ₽",
+            "Игровой ник: " + playerName,
+            "Платформа: " + platform.value,
+            "Комментарий: " + (comment.value.trim() || "Нет"),
+            "",
+            "Подскажи, пожалуйста, как оплатить."
+        ].join("\n");
+
+        const telegramUrl =
+            "https://t.me/CVKME?text=" + encodeURIComponent(message);
+
+        window.open(telegramUrl, "_blank", "noopener,noreferrer");
+    });
+
+    updateCheckoutSummary();
+})();
+</script>
+
+<section class="section zyrion-profile" id="player-profile">
+    <div class="container">
+        <div class="section-kicker">ZYRION SMP / PLAYER ACCOUNT</div>
+        <h2 class="section-title">Профиль игрока</h2>
+        <p class="section-description">
+            Твоя игровая карточка и персональная информация.
+        </p>
+
+        <div class="profile-layout">
+            <div class="profile-preview-card">
+                <div class="profile-cover">
+                    <span class="profile-cover-label">ZYRION MEMBER</span>
+                    <span class="profile-cover-symbol">Z</span>
+                </div>
+
+                <div class="profile-avatar-area">
+                    <div class="profile-avatar" id="zyrionProfileAvatar">
+                        Z
+                    </div>
+                    <span class="profile-online-indicator"></span>
+                </div>
+
+                <div class="profile-main-info">
+                    <div class="profile-name-row">
+                        <h3 id="zyrionProfileName">Игрок ZYRION</h3>
+                        <span class="profile-member-label">PLAYER</span>
+                    </div>
+                    <p id="zyrionProfileNickname">@player</p>
+                    <div class="profile-rank-display">
+                        <span>ПРИВИЛЕГИЯ</span>
+                        <strong id="zyrionProfileRank">PLAYER</strong>
+                    </div>
+                </div>
+
+                <div class="profile-stat-grid">
+                    <div class="profile-stat">
+                        <span>ПЛАТФОРМА</span>
+                        <strong id="zyrionProfilePlatform">Java Edition</strong>
+                    </div>
+                    <div class="profile-stat">
+                        <span>СТАТУС</span>
+                        <strong>Участник</strong>
+                    </div>
+                </div>
+
+                <div class="profile-card-footer">
+                    <span>ZYRION SMP</span>
+                    <span id="zyrionProfileDate">Профиль не создан</span>
+                </div>
+            </div>
+
+            <div class="profile-edit-card">
+                <div class="profile-edit-heading">
+                    <span class="profile-edit-number">01</span>
+                    <div>
+                        <h3>Настройки профиля</h3>
+                        <p>Заполни информацию о своём персонаже.</p>
+                    </div>
+                </div>
+
+                <label class="profile-label" for="profilePlayerName">
+                    Отображаемое имя
+                </label>
+                <input
+                    class="profile-input"
+                    id="profilePlayerName"
+                    type="text"
+                    maxlength="24"
+                    placeholder="Как тебя называть?"
+                >
+
+                <label class="profile-label" for="profilePlayerNickname">
+                    Игровой ник
+                </label>
+                <input
+                    class="profile-input"
+                    id="profilePlayerNickname"
+                    type="text"
+                    maxlength="32"
+                    placeholder="Например, Player123"
+                >
+
+                <label class="profile-label" for="profileAvatarUrl">
+                    Ссылка на аватар
+                </label>
+                <input
+                    class="profile-input"
+                    id="profileAvatarUrl"
+                    type="url"
+                    maxlength="500"
+                    placeholder="https://example.com/avatar.png"
+                >
+
+                <label class="profile-label" for="profilePlayerPlatform">
+                    Платформа
+                </label>
+                <select class="profile-input" id="profilePlayerPlatform">
+                    <option value="Java Edition">Java Edition</option>
+                    <option value="Bedrock Edition">Bedrock Edition</option>
+                </select>
+
+                <label class="profile-label" for="profilePlayerRank">
+                    Твоя привилегия
+                </label>
+                <select class="profile-input" id="profilePlayerRank">
+                    <option value="PLAYER">PLAYER</option>
+                    <option value="FLUGA">FLUGA</option>
+                    <option value="FAVORITE">FAVORITE</option>
+                    <option value="PREMIUM">PREMIUM</option>
+                    <option value="ELITE">ELITE</option>
+                    <option value="PHOENIX">PHOENIX</option>
+                    <option value="SANTA">SANTA</option>
+                    <option value="FEMBOY">FEMBOY</option>
+                    <option value="KAISER">KAISER</option>
+                    <option value="ZYRION">ZYRION</option>
+                </select>
+
+                <div class="profile-edit-actions">
+                    <button type="button" id="zyrionSaveProfile"
+                        class="profile-save-button">
+                        Сохранить профиль
+                    </button>
+                    <button type="button" id="zyrionResetProfile"
+                        class="profile-reset-button">
+                        Сбросить
+                    </button>
+                </div>
+
+                <p class="profile-save-status" id="zyrionProfileStatus"
+                    aria-live="polite">
+                    Изменения пока не сохранены.
+                </p>
+            </div>
+        </div>
+
+        <div class="profile-bottom-note">
+            <span>◆</span>
+            <p>
+                Сейчас данные профиля хранятся только в этом браузере.
+                После подключения авторизации появится возможность
+                использовать аккаунт на разных устройствах.
+            </p>
+        </div>
+    </div>
+</section>
+
+<style>
+.zyrion-profile {
+    overflow: hidden;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: 22px;
+    align-items: start;
+    margin-top: 32px;
+}
+
+.profile-preview-card,
+.profile-edit-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid rgba(170, 130, 220, .23);
+    border-radius: 21px;
+    background: linear-gradient(145deg, #201a2b, #121018);
+}
+
+.profile-cover {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 135px;
+    padding: 23px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(190, 140, 255, .35), transparent 35%),
+        linear-gradient(120deg, #533474, #21172e 75%);
+}
+
+.profile-cover-label {
+    color: #e1caff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.profile-cover-symbol {
+    position: absolute;
+    right: 20px;
+    bottom: -38px;
+    color: rgba(255, 255, 255, .09);
+    font-size: 145px;
+    font-weight: 900;
+}
+
+.profile-avatar-area {
+    position: relative;
+    margin: -48px 0 0 25px;
+    width: 96px;
+    height: 96px;
+}
+
+.profile-avatar {
+    display: grid;
+    place-items: center;
+    width: 96px;
+    height: 96px;
+    overflow: hidden;
+    border: 4px solid #1b1625;
+    border-radius: 25px;
+    background: linear-gradient(140deg, #9867c8, #38234d);
+    color: white;
+    font-size: 39px;
+    font-weight: 900;
+    background-position: center;
+    background-size: cover;
+}
+
+.profile-online-indicator {
+    position: absolute;
+    right: -3px;
+    bottom: 5px;
+    width: 15px;
+    height: 15px;
+    border: 3px solid #1b1625;
+    border-radius: 50%;
+    background: #a58bc3;
+}
+
+.profile-main-info {
+    padding: 15px 25px 20px;
+}
+
+.profile-name-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.profile-name-row h3 {
+    margin: 0;
+    color: #f4eefc;
+    font-size: 22px;
+}
+
+.profile-member-label {
+    padding: 5px 8px;
+    border: 1px solid rgba(175, 135, 225, .3);
+    border-radius: 6px;
+    color: #c5a2ef;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.profile-main-info > p {
+    margin: 7px 0 20px;
+    color: #988da5;
+    font-size: 13px;
+}
+
+.profile-rank-display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 13px;
+    border: 1px solid rgba(175, 135, 225, .2);
+    border-radius: 11px;
+    background: rgba(10, 9, 16, .35);
+}
+
+.profile-rank-display span,
+.profile-stat span {
+    color: #968aa3;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.profile-rank-display strong {
+    color: #d1b1ff;
+    font-size: 14px;
+}
+
+.profile-stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 0 25px 20px;
+}
+
+.profile-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 13px;
+    border: 1px solid rgba(170, 130, 220, .15);
+    border-radius: 10px;
+}
+
+.profile-stat strong {
+    color: #eee6f7;
+    font-size: 12px;
+}
+
+.profile-card-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 16px 25px;
+    border-top: 1px solid rgba(170, 130, 220, .15);
+    color: #8e849a;
+    font-size: 10px;
+}
+
+.profile-edit-card {
+    padding: 26px;
+}
+
+.profile-edit-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 24px;
+}
+
+.profile-edit-number {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border: 1px solid rgba(185, 145, 240, .35);
+    border-radius: 13px;
+    background: #342346;
+    color: #d1b2ff;
+    font-weight: 900;
+}
+
+.profile-edit-heading h3 {
+    margin: 0 0 5px;
+    color: #f3edf9;
+    font-size: 18px;
+}
+
+.profile-edit-heading p {
+    margin: 0;
+    color: #968da1;
+    font-size: 12px;
+}
+
+.profile-label {
+    display: block;
+    margin: 17px 0 8px;
+    color: #c8bed4;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.profile-input {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    box-sizing: border-box;
+    padding: 12px 13px;
+    border: 1px solid rgba(160, 130, 200, .25);
+    border-radius: 10px;
+    outline: none;
+    background: #100e17;
+    color: #f0eafa;
+    font: inherit;
+    font-size: 13px;
+}
+
+.profile-input:focus {
+    border-color: #a77bdf;
+    box-shadow: 0 0 0 3px rgba(155, 100, 220, .12);
+}
+
+.profile-input option {
+    background: #17131f;
+    color: white;
+}
+
+.profile-edit-actions {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.profile-save-button,
+.profile-reset-button {
+    min-height: 46px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.profile-save-button {
+    border: 0;
+    background: linear-gradient(105deg, #8551bd, #512b7e);
+    color: white;
+}
+
+.profile-reset-button {
+    border: 1px solid rgba(170, 130, 220, .25);
+    background: #191521;
+    color: #c6b5d9;
+}
+
+.profile-save-status {
+    min-height: 16px;
+    margin: 13px 0 0;
+    color: #a994c0;
+    font-size: 11px;
+}
+
+.profile-bottom-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 22px;
+    padding: 17px;
+    border: 1px solid rgba(170, 130, 220, .18);
+    border-radius: 13px;
+    background: rgba(25, 19, 35, .6);
+}
+
+.profile-bottom-note span {
+    color: #c39afa;
+}
+
+.profile-bottom-note p {
+    margin: 0;
+    color: #a69bad;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-edit-card {
+        padding: 21px;
+    }
+}
+
+@media (max-width: 420px) {
+    .profile-edit-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card-footer {
+        flex-direction: column;
+    }
+}
+</style>
+
+<script>
+(function () {
+    const storageKey = "zyrion_player_profile_v1";
+
+    const fields = {
+        name: document.getElementById("profilePlayerName"),
+        nickname: document.getElementById("profilePlayerNickname"),
+        avatar: document.getElementById("profileAvatarUrl"),
+        platform: document.getElementById("profilePlayerPlatform"),
+        rank: document.getElementById("profilePlayerRank")
+    };
+
+    const saveButton = document.getElementById("zyrionSaveProfile");
+    const resetButton = document.getElementById("zyrionResetProfile");
+    const status = document.getElementById("zyrionProfileStatus");
+
+    if (!saveButton || !resetButton || !fields.name) return;
+
+    const preview = {
+        name: document.getElementById("zyrionProfileName"),
+        nickname: document.getElementById("zyrionProfileNickname"),
+        avatar: document.getElementById("zyrionProfileAvatar"),
+        rank: document.getElementById("zyrionProfileRank"),
+        platform: document.getElementById("zyrionProfilePlatform"),
+        date: document.getElementById("zyrionProfileDate")
+    };
+
+    function safeAvatarUrl(value) {
+        try {
+            const url = new URL(value);
+            if (url.protocol === "https:" || url.protocol === "http:") {
+                return url.href;
+            }
+        } catch (error) {}
+        return "";
+    }
+
+    function updatePreview(data) {
+        const displayName = data.name || "Игрок ZYRION";
+        const nickname = data.nickname || "player";
+        const avatarUrl = safeAvatarUrl(data.avatar || "");
+
+        preview.name.textContent = displayName;
+        preview.nickname.textContent = "@" + nickname;
+        preview.rank.textContent = data.rank || "PLAYER";
+        preview.platform.textContent = data.platform || "Java Edition";
+        preview.date.textContent = data.created || "Профиль не создан";
+
+        preview.avatar.textContent =
+            displayName.charAt(0).toUpperCase() || "Z";
+
+        preview.avatar.style.backgroundImage = avatarUrl
+            ? "url(" + JSON.stringify(avatarUrl) + ")"
+            : "linear-gradient(140deg, #9867c8, #38234d)";
+    }
+
+    function readProfile() {
+        try {
+            const saved = localStorage.getItem(storageKey);
+            return saved ? JSON.parse(saved) : null;
+        } catch (error) {
+            return null;
+        }
+    }
+
+    function loadProfile() {
+        const data = readProfile();
+        if (!data) {
+            updatePreview({});
+            return;
+        }
+
+        fields.name.value = data.name || "";
+        fields.nickname.value = data.nickname || "";
+        fields.avatar.value = data.avatar || "";
+        fields.platform.value = data.platform || "Java Edition";
+        fields.rank.value = data.rank || "PLAYER";
+
+        updatePreview(data);
+        status.textContent = "Загружен сохранённый профиль.";
+    }
+
+    saveButton.addEventListener("click", function () {
+        const name = fields.name.value.trim();
+        const nickname = fields.nickname.value.trim();
+        const avatar = fields.avatar.value.trim();
+
+        if (!name || !nickname) {
+            status.textContent = "Заполни отображаемое имя и игровой ник.";
+            return;
+        }
+
+        if (!/^[a-zA-Z0-9_]{1,32}$/.test(nickname)) {
+            status.textContent =
+                "Игровой ник: латинские буквы, цифры и _.";
+            return;
+        }
+
+        if (avatar && !safeAvatarUrl(avatar)) {
+            status.textContent =
+                "Укажи корректную ссылку на аватар с http:// или https://.";
+            return;
+        }
+
+        const oldData = readProfile() || {};
+        const data = {
+            name: name,
+            nickname: nickname,
+            avatar: avatar,
+            platform: fields.platform.value,
+            rank: fields.rank.value,
+            created: oldData.created ||
+                new Date().toLocaleDateString("ru-RU")
+        };
+
+        try {
+            localStorage.setItem(storageKey, JSON.stringify(data));
+            updatePreview(data);
+            status.textContent = "Профиль сохранён в этом браузере.";
+        } catch (error) {
+            status.textContent =
+                "Не удалось сохранить профиль. Проверь настройки браузера.";
+        }
+    });
+
+    resetButton.addEventListener("click", function () {
+        try {
+            localStorage.removeItem(storageKey);
+        } catch (error) {}
+
+        Object.values(fields).forEach(function (field) {
+            field.value = "";
+        });
+
+        fields.platform.value = "Java Edition";
+        fields.rank.value = "PLAYER";
+
+        updatePreview({});
+        status.textContent = "Локальный профиль сброшен.";
+    });
+
+    loadProfile();
+})();
+</script>
+
+<section class="section zyrion-auth" id="account">
+    <div class="container">
+        <div class="section-kicker">ZYRION SMP / ACCOUNT</div>
+        <h2 class="section-title">Твой аккаунт</h2>
+        <p class="section-description">
+            Создай аккаунт или войди в существующий.
+        </p>
+
+        <div class="auth-layout">
+            <div class="auth-info">
+                <div class="auth-logo">Z</div>
+                <span class="auth-overline">WELCOME TO ZYRION</span>
+                <h3>Твоя история начинается здесь</h3>
+                <p>
+                    Аккаунт ZYRION SMP объединит твой профиль,
+                    игровую информацию и возможности проекта.
+                </p>
+                <div class="auth-feature">
+                    <span>01</span>
+                    <div>
+                        <strong>Личный профиль</strong>
+                        <p>Информация о твоём игровом аккаунте.</p>
+                    </div>
+                </div>
+                <div class="auth-feature">
+                    <span>02</span>
+                    <div>
+                        <strong>Привилегии</strong>
+                        <p>Информация о твоём статусе на сервере.</p>
+                    </div>
+                </div>
+                <div class="auth-feature">
+                    <span>03</span>
+                    <div>
+                        <strong>Единый аккаунт</strong>
+                        <p>Основа для будущих функций проекта.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="auth-form-card">
+                <div class="auth-tabs">
+                    <button type="button" class="auth-tab active"
+                        data-auth-tab="login">
+                        Вход
+                    </button>
+                    <button type="button" class="auth-tab"
+                        data-auth-tab="register">
+                        Регистрация
+                    </button>
+                </div>
+
+                <form id="zyrionLoginForm" class="auth-form">
+                    <div class="auth-form-heading">
+                        <h3>С возвращением!</h3>
+                        <p>Войди в свой аккаунт ZYRION.</p>
+                    </div>
+
+                    <label class="auth-label" for="authLoginEmail">
+                        Электронная почта
+                    </label>
+                    <input class="auth-input" id="authLoginEmail"
+                        type="email" maxlength="120"
+                        placeholder="name@example.com" autocomplete="email"
+                        required>
+
+                    <label class="auth-label" for="authLoginPassword">
+                        Пароль
+                    </label>
+                    <input class="auth-input" id="authLoginPassword"
+                        type="password" maxlength="128"
+                        placeholder="Твой пароль"
+                        autocomplete="current-password" required>
+
+                    <button class="auth-submit" type="submit">
+                        Войти в аккаунт →
+                    </button>
+                </form>
+
+                <form id="zyrionRegisterForm" class="auth-form" hidden>
+                    <div class="auth-form-heading">
+                        <h3>Создание аккаунта</h3>
+                        <p>Заполни данные для будущей регистрации.</p>
+                    </div>
+
+                    <label class="auth-label" for="authRegisterNickname">
+                        Игровой ник
+                    </label>
+                    <input class="auth-input" id="authRegisterNickname"
+                        type="text" maxlength="32"
+                        placeholder="Player123" autocomplete="username"
+                        required>
+
+                    <label class="auth-label" for="authRegisterEmail">
+                        Электронная почта
+                    </label>
+                    <input class="auth-input" id="authRegisterEmail"
+                        type="email" maxlength="120"
+                        placeholder="name@example.com"
+                        autocomplete="email" required>
+
+                    <label class="auth-label" for="authRegisterPassword">
+                        Пароль
+                    </label>
+                    <input class="auth-input" id="authRegisterPassword"
+                        type="password" minlength="8" maxlength="128"
+                        placeholder="Минимум 8 символов"
+                        autocomplete="new-password" required>
+
+                    <label class="auth-label" for="authRegisterRepeat">
+                        Повтори пароль
+                    </label>
+                    <input class="auth-input" id="authRegisterRepeat"
+                        type="password" minlength="8" maxlength="128"
+                        placeholder="Повтори пароль"
+                        autocomplete="new-password" required>
+
+                    <button class="auth-submit" type="submit">
+                        Создать аккаунт →
+                    </button>
+                </form>
+
+                <div class="auth-message" id="zyrionAuthMessage"
+                    role="status" aria-live="polite">
+                    Авторизация будет подключена после настройки сервера аккаунтов.
+                </div>
+
+                <div class="auth-security-note">
+                    <span>◆</span>
+                    <p>
+                        Не используй здесь настоящий пароль:
+                        подключение защищённой авторизации ещё не выполнено.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+.zyrion-auth {
+    overflow: hidden;
+}
+
+.auth-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 22px;
+    margin-top: 32px;
+    align-items: stretch;
+}
+
+.auth-info,
+.auth-form-card {
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid rgba(170, 130, 220, .23);
+    border-radius: 21px;
+    background: linear-gradient(145deg, #211a2c, #121018);
+}
+
+.auth-info {
+    background:
+        radial-gradient(circle at 85% 10%, rgba(135, 80, 190, .22), transparent 35%),
+        linear-gradient(145deg, #251b33, #121018);
+}
+
+.auth-logo {
+    display: grid;
+    place-items: center;
+    width: 66px;
+    height: 66px;
+    margin-bottom: 28px;
+    border: 1px solid rgba(205, 170, 255, .5);
+    border-radius: 20px;
+    background: linear-gradient(140deg, #8050b4, #342044);
+    color: white;
+    font-size: 35px;
+    font-weight: 900;
+    box-shadow: 0 12px 30px rgba(100, 55, 150, .25);
+}
+
+.auth-overline {
+    color: #b995ed;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.auth-info h3 {
+    margin: 12px 0;
+    color: #f4eefc;
+    font-size: clamp(23px, 4vw, 32px);
+    line-height: 1.25;
+}
+
+.auth-info > p {
+    color: #aaa0b5;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.auth-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.auth-feature > span {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border: 1px solid rgba(180, 140, 230, .3);
+    border-radius: 10px;
+    background: rgba(100, 65, 140, .25);
+    color: #c5a3f0;
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.auth-feature strong {
+    color: #eee6f7;
+    font-size: 13px;
+}
+
+.auth-feature p {
+    margin: 5px 0 0;
+    color: #978da2;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.auth-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+    padding: 5px;
+    border: 1px solid rgba(170, 130, 220, .16);
+    border-radius: 12px;
+    background: #100e17;
+}
+
+.auth-tab {
+    padding: 12px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: #a49aad;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.auth-tab.active {
+    background: linear-gradient(105deg, #7950a9, #4b2c6b);
+    color: white;
+}
+
+.auth-form-heading {
+    margin: 25px 0;
+}
+
+.auth-form-heading h3 {
+    margin: 0 0 7px;
+    color: #f5effc;
+    font-size: 22px;
+}
+
+.auth-form-heading p {
+    margin: 0;
+    color: #9d93a8;
+    font-size: 12px;
+}
+
+.auth-label {
+    display: block;
+    margin: 17px 0 8px;
+    color: #c9bfd5;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.auth-input {
+    display: block;
+    width: 100%;
+    min-height: 47px;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid rgba(160, 130, 200, .25);
+    border-radius: 10px;
+    outline: none;
+    background: #100e17;
+    color: #f0eafa;
+    font: inherit;
+    font-size: 13px;
+}
+
+.auth-input:focus {
+    border-color: #a77bdf;
+    box-shadow: 0 0 0 3px rgba(155, 100, 220, .12);
+}
+
+.auth-input::placeholder {
+    color: #70677b;
+}
+
+.auth-submit {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: 0;
+    border-radius: 11px;
+    background: linear-gradient(105deg, #8551bd, #512b7e);
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: filter .2s ease, transform .2s ease;
+}
+
+.auth-submit:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+.auth-message {
+    margin-top: 17px;
+    padding: 13px;
+    border: 1px solid rgba(170, 130, 220, .2);
+    border-radius: 10px;
+    background: rgba(10, 9, 16, .35);
+    color: #c1a7e1;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.auth-security-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.auth-security-note span {
+    color: #c39afa;
+}
+
+.auth-security-note p {
+    margin: 0;
+    color: #8d8498;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+    .auth-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-info,
+    .auth-form-card {
+        padding: 22px;
+    }
+}
+</style>
+
+<script>
+(function () {
+    const tabs = document.querySelectorAll("[data-auth-tab]");
+    const loginForm = document.getElementById("zyrionLoginForm");
+    const registerForm = document.getElementById("zyrionRegisterForm");
+    const message = document.getElementById("zyrionAuthMessage");
+
+    if (!loginForm || !registerForm || !message) return;
+
+    function switchAuthTab(tabName) {
+        const isLogin = tabName === "login";
+
+        loginForm.hidden = !isLogin;
+        registerForm.hidden = isLogin;
+
+        tabs.forEach(function (tab) {
+            tab.classList.toggle(
+                "active",
+                tab.dataset.authTab === tabName
+            );
+        });
+
+        message.textContent = isLogin
+            ? "Вход станет доступен после подключения авторизации."
+            : "Регистрация станет доступна после подключения авторизации.";
+    }
+
+    tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+            switchAuthTab(tab.dataset.authTab);
+        });
+    });
+
+    loginForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        message.textContent =
+            "Авторизация пока не подключена. Пароль не отправлялся и не сохранялся.";
+    });
+
+    registerForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const nickname =
+            document.getElementById("authRegisterNickname").value.trim();
+        const email =
+            document.getElementById("authRegisterEmail").value.trim();
+        const password =
+            document.getElementById("authRegisterPassword").value;
+        const repeat =
+            document.getElementById("authRegisterRepeat").value;
+
+        if (!/^[a-zA-Z0-9_]{1,32}$/.test(nickname)) {
+            message.textContent =
+                "Игровой ник: латинские буквы, цифры и _.";
+            return;
+        }
+
+        if (!email || !email.includes("@")) {
+            message.textContent = "Укажи корректную электронную почту.";
+            return;
+        }
+
+        if (password.length < 8) {
+            message.textContent = "Пароль должен содержать минимум 8 символов.";
+            return;
+        }
+
+        if (password !== repeat) {
+            message.textContent = "Пароли не совпадают.";
+            return;
+        }
+
+        message.textContent =
+            "Форма заполнена. Регистрация станет доступна после подключения защищённой авторизации. Данные не отправлялись и не сохранялись.";
+    });
+})();
+</script>
+
+<section class="section zyrion-news" id="news">
+    <div class="container">
+        <div class="section-kicker">ZYRION SMP / NEWS CENTER</div>
+        <h2 class="section-title">Новости проекта</h2>
+        <p class="section-description">
+            Новости, объявления и важная информация о ZYRION SMP.
+        </p>
+
+        <div class="news-toolbar">
+            <div class="news-filters">
+                <button class="news-filter active" data-news-filter="all" type="button">Все</button>
+                <button class="news-filter" data-news-filter="updates" type="button">Обновления</button>
+                <button class="news-filter" data-news-filter="events" type="button">События</button>
+                <button class="news-filter" data-news-filter="info" type="button">Информация</button>
+            </div>
+
+            <div class="news-count">
+                <span class="news-count-dot"></span>
+                <span id="zyrionNewsCount">3 публикации</span>
+            </div>
+        </div>
+
+        <div class="news-grid" id="zyrionNewsGrid">
+            <article class="news-card" data-news-category="info">
+                <div class="news-card-cover news-cover-welcome">
+                    <span class="news-cover-symbol">Z</span>
+                    <span class="news-category">ИНФОРМАЦИЯ</span>
+                    <span class="news-cover-number">01</span>
+                </div>
+                <div class="news-card-content">
+                    <div class="news-meta">
+                        <span>ZYRION SMP</span>
+                        <span>О проекте</span>
+                    </div>
+                    <h3>Добро пожаловать в ZYRION SMP</h3>
+                    <p>
+                        Здесь находится основная информация о нашем
+                        Minecraft-проекте и способах подключения.
+                    </p>
+                    <button class="news-read-button" type="button"
+                        data-news-open="welcome">
+                        Читать подробнее <span>→</span>
+                    </button>
+                </div>
+            </article>
+
+            <article class="news-card" data-news-category="updates">
+                <div class="news-card-cover news-cover-platform">
+                    <span class="news-cover-symbol">01</span>
+                    <span class="news-category">ОБНОВЛЕНИЯ</span>
+                    <span class="news-cover-number">02</span>
+                </div>
+                <div class="news-card-content">
+                    <div class="news-meta">
+                        <span>ZYRION SMP</span>
+                        <span>Подключение</span>
+                    </div>
+                    <h3>Java и Bedrock Edition</h3>
+                    <p>
+                        Для подключения предусмотрены адреса
+                        Java Edition и Bedrock Edition.
+                    </p>
+                    <button class="news-read-button" type="button"
+                        data-news-open="platforms">
+                        Читать подробнее <span>→</span>
+                    </button>
+                </div>
+            </article>
+
+            <article class="news-card" data-news-category="info">
+                <div class="news-card-cover news-cover-shop">
+                    <span class="news-cover-symbol">NX</span>
+                    <span class="news-category">ИНФОРМАЦИЯ</span>
+                    <span class="news-cover-number">03</span>
+                </div>
+                <div class="news-card-content">
+                    <div class="news-meta">
+                        <span>ZYRION SMP</span>
+                        <span>Привилегии</span>
+                    </div>
+                    <h3>Магазин привилегий</h3>
+                    <p>
+                        На сайте можно посмотреть доступные ранги
+                        и подготовить заявку на покупку.
+                    </p>
+                    <button class="news-read-button" type="button"
+                        data-news-open="shop">
+                        Читать подробнее <span>→</span>
+                    </button>
+                </div>
+            </article>
+        </div>
+
+        <div class="news-empty" id="zyrionNewsEmpty" hidden>
+            В этой категории пока нет публикаций.
+        </div>
+
+        <div class="news-modal" id="zyrionNewsModal"
+            aria-hidden="true">
+            <div class="news-modal-backdrop" data-news-close></div>
+            <div class="news-modal-panel" role="dialog"
+                aria-modal="true" aria-labelledby="zyrionNewsModalTitle">
+                <button class="news-modal-close" type="button"
+                    data-news-close aria-label="Закрыть">×</button>
+                <span class="news-modal-label">ZYRION SMP / NEWS</span>
+                <h3 id="zyrionNewsModalTitle">Публикация</h3>
+                <div class="news-modal-divider"></div>
+                <div class="news-modal-text" id="zyrionNewsModalText"></div>
+                <button class="news-modal-done" type="button"
+                    data-news-close>Понятно</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+.zyrion-news {
+    overflow: hidden;
+}
+
+.news-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0 20px;
+}
+
+.news-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.news-filter {
+    padding: 10px 15px;
+    border: 1px solid rgba(170, 130, 220, .2);
+    border-radius: 9px;
+    background: #17131f;
+    color: #aaa0b5;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.news-filter:hover,
+.news-filter.active {
+    border-color: #9266c0;
+    background: #38254f;
+    color: #f0e4ff;
+}
+
+.news-count {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #a99bb8;
+    font-size: 11px;
+}
+
+.news-count-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #b68be9;
+    box-shadow: 0 0 10px rgba(182, 139, 233, .6);
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.news-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid rgba(170, 130, 220, .2);
+    border-radius: 17px;
+    background: linear-gradient(145deg, #201a2b, #121018);
+    transition: transform .2s ease, border-color .2s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(190, 150, 240, .5);
+}
+
+.news-card[hidden] {
+    display: none;
+}
+
+.news-card-cover {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 155px;
+    padding: 18px;
+    overflow: hidden;
+    background: linear-gradient(130deg, #65408a, #24172f);
+}
+
+.news-cover-platform {
+    background:
+        radial-gradient(circle at 80% 20%, rgba(130, 190, 255, .25), transparent 40%),
+        linear-gradient(130deg, #344b70, #171d31);
+}
+
+.news-cover-shop {
+    background:
+        radial-gradient(circle at 80% 20%, rgba(205, 165, 255, .28), transparent 40%),
+        linear-gradient(130deg, #714b8e, #271b35);
+}
+
+.news-category {
+    position: relative;
+    z-index: 1;
+    padding: 7px 9px;
+    border: 1px solid rgba(255, 255, 255, .22);
+    border-radius: 7px;
+    background: rgba(10, 8, 16, .25);
+    color: #f0e4ff;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.news-cover-symbol {
+    position: absolute;
+    right: 12px;
+    bottom: -30px;
+    color: rgba(255, 255, 255, .12);
+    font-size: 115px;
+    font-weight: 900;
+}
+
+.news-cover-number {
+    position: absolute;
+    right: 17px;
+    top: 17px;
+    color: rgba(255, 255, 255, .65);
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.news-card-content {
+    padding: 20px;
+}
+
+.news-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    color: #a58bbd;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .8px;
+}
+
+.news-meta span:last-child {
+    color: #81768e;
+}
+
+.news-card-content h3 {
+    min-height: 48px;
+    margin: 16px 0 9px;
+    color: #f2ebfa;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.news-card-content p {
+    min-height: 60px;
+    margin: 0;
+    color: #a49aaa;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.news-read-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px 0 0;
+    border: 0;
+    border-top: 1px solid rgba(170, 130, 220, .17);
+    background: transparent;
+    color: #c9a6f0;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    text-align: left;
+}
+
+.news-read-button span {
+    font-size: 18px;
+    transition: transform .2s ease;
+}
+
+.news-read-button:hover span {
+    transform: translateX(5px);
+}
+
+.news-empty {
+    padding: 35px 15px;
+    border: 1px dashed rgba(170, 130, 220, .25);
+    border-radius: 14px;
+    color: #a99bb8;
+    font-size: 13px;
+    text-align: center;
+}
+
+.news-modal {
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+}
+
+.news-modal.open {
+    display: flex;
+}
+
+.news-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(5, 4, 9, .82);
+    backdrop-filter: blur(7px);
+}
+
+.news-modal-panel {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 540px);
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 28px;
+    border: 1px solid rgba(185, 145, 235, .35);
+    border-radius: 19px;
+    background: linear-gradient(145deg, #261d33, #121018);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, .4);
+}
+
+.news-modal-close {
+    position: absolute;
+    top: 13px;
+    right: 16px;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(170, 130, 220, .2);
+    border-radius: 10px;
+    background: #191421;
+    color: #d8c6eb;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.news-modal-label {
+    color: #bd9be5;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.news-modal-panel h3 {
+    margin: 18px 40px 15px 0;
+    color: #f4eefc;
+    font-size: 24px;
+}
+
+.news-modal-divider {
+    height: 1px;
+    background: rgba(170, 130, 220, .2);
+}
+
+.news-modal-text {
+    padding: 18px 0;
+    color: #c2b8cc;
+    font-size: 13px;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.news-modal-done {
+    width: 100%;
+    padding: 13px;
+    border: 0;
+    border-radius: 10px;
+    background: linear-gradient(105deg, #8551bd, #512b7e);
+    color: white;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+@media (max-width: 850px) {
+    .news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .news-card-content h3,
+    .news-card-content p {
+        min-height: 0;
+    }
+
+    .news-modal-panel {
+        padding: 22px;
+    }
+}
+</style>
+
+<script>
+(function () {
+    const grid = document.getElementById("zyrionNewsGrid");
+    const filters = document.querySelectorAll("[data-news-filter]");
+    const count = document.getElementById("zyrionNewsCount");
+    const empty = document.getElementById("zyrionNewsEmpty");
+    const modal = document.getElementById("zyrionNewsModal");
+    const modalTitle = document.getElementById("zyrionNewsModalTitle");
+    const modalText = document.getElementById("zyrionNewsModalText");
+
+    if (!grid || !modal) return;
+
+    const articles = {
+        welcome: {
+            title: "Добро пожаловать в ZYRION SMP",
+            text:
+                "ZYRION SMP — Minecraft-проект с поддержкой Java Edition и Bedrock Edition.\n\n" +
+                "На сайте собрана информация о подключении, привилегиях, " +
+                "профиле игрока и поддержке.\n\n" +
+                "Перед игрой ознакомься с правилами сервера."
+        },
+        platforms: {
+            title: "Java и Bedrock Edition",
+            text:
+                "Для Java Edition:\n" +
+                "zyrion-smp.mc.mcfreehost.com\n\n" +
+                "Для Bedrock Edition:\n" +
+                "bedrock.zyrion-smp.mc.mcfreehost.com\n\n" +
+                "Порт Bedrock: 47729.\n\n" +
+                "Проверь совместимость своей версии игры с указанными " +
+                "на странице подключения версиями."
+        },
+        shop: {
+            title: "Магазин привилегий",
+            text:
+                "На странице магазина можно ознакомиться с доступными " +
+                "привилегиями и их стоимостью.\n\n" +
+                "После заполнения заявки она откроется в Telegram " +
+                "для связи с администрацией @CVKME.\n\n" +
+                "Отправка заявки не означает автоматическую оплату " +
+                "или автоматическую выдачу привилегии."
+        }
+    };
+
+    function updateCount() {
+        const visible = grid.querySelectorAll(
+            ".news-card:not([hidden])"
+        ).length;
+
+        count.textContent = visible + " публикации";
+        empty.hidden = visible !== 0;
+    }
+
+    filters.forEach(function (filter) {
+        filter.addEventListener("click", function () {
+            const category = filter.dataset.newsFilter;
+
+            filters.forEach(function (item) {
+                item.classList.toggle("active", item === filter);
+            });
+
+            grid.querySelectorAll(".news-card").forEach(function (card) {
+                card.hidden =
+                    category !== "all" &&
+                    card.dataset.newsCategory !== category;
+            });
+
+            updateCount();
+        });
+    });
+
+    function closeModal() {
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+    }
+
+    grid.addEventListener("click", function (event) {
+        const button = event.target.closest("[data-news-open]");
+        if (!button) return;
+
+        const article = articles[button.dataset.newsOpen];
+        if (!article) return;
+
+        modalTitle.textContent = article.title;
+        modalText.textContent = article.text;
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+    });
+
+    modal.querySelectorAll("[data-news-close]").forEach(function (button) {
+        button.addEventListener("click", closeModal);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && modal.classList.contains("open")) {
+            closeModal();
+        }
+    });
+
+    updateCount();
+})();
+</script>
+
+<section class="section zyrion-support" id="support">
+    <div class="container">
+        <div class="section-kicker">ZYRION SMP / SUPPORT CENTER</div>
+        <h2 class="section-title">Центр поддержки</h2>
+        <p class="section-description">
+            Возник вопрос или нужна помощь? Подготовь обращение администрации.
+        </p>
+
+        <div class="support-layout">
+            <div class="support-form-card">
+                <div class="support-form-heading">
+                    <span class="support-icon">✦</span>
+                    <div>
+                        <h3>Новое обращение</h3>
+                        <p>Опиши свой вопрос максимально понятно.</p>
+                    </div>
+                </div>
+
+                <label class="support-label" for="supportTopic">
+                    Тема обращения
+                </label>
+                <select class="support-input" id="supportTopic">
+                    <option value="Общий вопрос">Общий вопрос</option>
+                    <option value="Покупка привилегии">Покупка привилегии</option>
+                    <option value="Проблема с оплатой">Проблема с оплатой</option>
+                    <option value="Проблема с аккаунтом">Проблема с аккаунтом</option>
+                    <option value="Техническая проблема">Техническая проблема</option>
+                    <option value="Жалоба на игрока">Жалоба на игрока</option>
+                    <option value="Другое">Другое</option>
+                </select>
+
+                <label class="support-label" for="supportNickname">
+                    Игровой ник
+                </label>
+                <input class="support-input" id="supportNickname"
+                    type="text" maxlength="32"
+                    placeholder="Твой игровой ник">
+
+                <label class="support-label" for="supportContact">
+                    Контакт для ответа (необязательно)
+                </label>
+                <input class="support-input" id="supportContact"
+                    type="text" maxlength="80"
+                    placeholder="@Telegram или другой контакт">
+
+                <label class="support-label" for="supportDescription">
+                    Описание обращения
+                </label>
+                <textarea class="support-input support-textarea"
+                    id="supportDescription" maxlength="1500"
+                    placeholder="Подробно опиши, что произошло..."></textarea>
+
+                <button type="button" class="support-submit"
+                    id="zyrionSupportSubmit">
+                    Отправить обращение в Telegram →
+                </button>
+
+                <p class="support-error" id="zyrionSupportError"
+                    role="alert" aria-live="polite"></p>
+
+                <p class="support-disclaimer">
+                    Кнопка откроет Telegram с подготовленным текстом.
+                    Сообщение отправляется только после твоего подтверждения.
+                </p>
+            </div>
+
+            <aside class="support-info-card">
+                <div class="support-info-top">
+                    <span>ZYRION HELP DESK</span>
+                    <span class="support-status-dot"></span>
+                </div>
+
+                <div class="support-big-icon">?</div>
+                <h3>Мы на связи</h3>
+                <p>
+                    По вопросам сервера, покупок и технических проблем
+                    обращайся к администрации проекта.
+                </p>
+
+                <div class="support-contact-box">
+                    <span>TELEGRAM</span>
+                    <strong>@CVKME</strong>
+                    <a href="https://t.me/CVKME"
+                        target="_blank" rel="noopener noreferrer">
+                        Открыть Telegram ↗
+                    </a>
+                </div>
+
+                <div class="support-contact-box">
+                    <span>СООБЩЕСТВО</span>
+                    <strong>ZYRION SMP</strong>
+                    <p>Информация о проекте находится на этом сайте.</p>
+                </div>
+
+                <div class="support-warning">
+                    <span>◆</span>
+                    <p>
+                        Никогда не сообщай пароли и коды подтверждения
+                        при обращении в поддержку.
+                    </p>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<style>
+.zyrion-support {
+    overflow: hidden;
+}
+
+.support-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr);
+    gap: 22px;
+    align-items: start;
+    margin-top: 32px;
+}
+
+.support-form-card,
+.support-info-card {
+    min-width: 0;
+    padding: 27px;
+    border: 1px solid rgba(170, 130, 220, .23);
+    border-radius: 20px;
+    background: linear-gradient(145deg, #201a2b, #121018);
+}
+
+.support-form-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 25px;
+}
+
+.support-icon {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border: 1px solid rgba(185, 145, 240, .35);
+    border-radius: 14px;
+    background: #38254f;
+    color: #d5b5ff;
+    font-size: 23px;
+}
+
+.support-form-heading h3 {
+    margin: 0 0 5px;
+    color: #f3edf9;
+    font-size: 19px;
+}
+
+.support-form-heading p {
+    margin: 0;
+    color: #968da1;
+    font-size: 12px;
+}
+
+.support-label {
+    display: block;
+    margin: 17px 0 8px;
+    color: #c8bed4;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.support-input {
+    display: block;
+    width: 100%;
+    min-height: 47px;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid rgba(160, 130, 200, .25);
+    border-radius: 10px;
+    outline: none;
+    background: #100e17;
+    color: #f0eafa;
+    font: inherit;
+    font-size: 13px;
+}
+
+.support-input:focus {
+    border-color: #a77bdf;
+    box-shadow: 0 0 0 3px rgba(155, 100, 220, .12);
+}
+
+.support-input option {
+    background: #17131f;
+    color: white;
+}
+
+.support-textarea {
+    min-height: 135px;
+    resize: vertical;
+}
+
+.support-submit {
+    width: 100%;
+    margin-top: 24px;
+    padding: 15px;
+    border: 0;
+    border-radius: 11px;
+    background: linear-gradient(105deg, #8551bd, #512b7e);
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.support-submit:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+.support-error {
+    min-height: 16px;
+    margin: 10px 0 0;
+    color: #ff9b9b;
+    font-size: 11px;
+}
+
+.support-disclaimer {
+    margin: 10px 0 0;
+    color: #898092;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.support-info-card {
+    background:
+        radial-gradient(circle at 85% 5%, rgba(125, 75, 180, .2), transparent 40%),
+        linear-gradient(145deg, #251c32, #121018);
+}
+
+.support-info-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #b99cdb;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.support-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #b58be9;
+    box-shadow: 0 0 12px rgba(181, 139, 233, .7);
+}
+
+.support-big-icon {
+    display: grid;
+    place-items: center;
+    width: 75px;
+    height: 75px;
+    margin: 35px 0 20px;
+    border: 1px solid rgba(195, 155, 255, .4);
+    border-radius: 22px;
+    background: linear-gradient(140deg, #8050b4, #342044);
+    color: white;
+    font-size: 43px;
+    font-weight: 900;
+}
+
+.support-info-card > h3 {
+    margin: 0 0 10px;
+    color: #f4eefc;
+    font-size: 25px;
+}
+
+.support-info-card > p {
+    margin: 0;
+    color: #a39aaa;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.support-contact-box {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 20px;
+    padding: 16px;
+    border: 1px solid rgba(170, 130, 220, .2);
+    border-radius: 12px;
+    background: rgba(10, 9, 16, .35);
+}
+
+.support-contact-box > span {
+    color: #a58bbd;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.support-contact-box strong {
+    color: #eee6f7;
+    font-size: 17px;
+}
+
+.support-contact-box a {
+    color: #c9a6f0;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.support-contact-box a:hover {
+    color: white;
+}
+
+.support-contact-box p {
+    margin: 0;
+    color: #a39aaa;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.support-warning {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 22px;
+    padding: 13px;
+    border: 1px solid rgba(170, 130, 220, .17);
+    border-radius: 10px;
+}
+
+.support-warning span {
+    color: #c39afa;
+}
+
+.support-warning p {
+    margin: 0;
+    color: #a69bad;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+    .support-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .support-form-card,
+    .support-info-card {
+        padding: 21px;
+    }
+}
+</style>
+
+<script>
+(function () {
+    const topic = document.getElementById("supportTopic");
+    const nickname = document.getElementById("supportNickname");
+    const contact = document.getElementById("supportContact");
+    const description = document.getElementById("supportDescription");
+    const submit = document.getElementById("zyrionSupportSubmit");
+    const error = document.getElementById("zyrionSupportError");
+
+    if (!submit || !topic || !nickname || !description) return;
+
+    submit.addEventListener("click", function () {
+        error.textContent = "";
+
+        const player = nickname.value.trim();
+        const details = description.value.trim();
+
+        if (!player) {
+            error.textContent = "Укажи игровой ник.";
+            nickname.focus();
+            return;
+        }
+
+        if (!/^[a-zA-Z0-9_]{1,32}$/.test(player)) {
+            error.textContent =
+                "Ник должен содержать латинские буквы, цифры и _.";
+            nickname.focus();
+            return;
+        }
+
+        if (details.length < 10) {
+            error.textContent =
+                "Опиши вопрос подробнее (минимум 10 символов).";
+            description.focus();
+            return;
+        }
+
+        const message = [
+            "Привет! У меня обращение по ZYRION SMP.",
+            "",
+            "Тема: " + topic.value,
+            "Игровой ник: " + player,
+            "Контакт: " + (contact.value.trim() || "Не указан"),
+            "",
+            "Описание:",
+            details
+        ].join("\n");
+
+        const url =
+            "https://t.me/CVKME?text=" + encodeURIComponent(message);
+
+        window.open(url, "_blank", "noopener,noreferrer");
+    });
+})();
+</script>
+
+<section class="section zyrion-status" id="server-status">
+    <div class="container">
+        <div class="section-kicker">ZYRION SMP / SERVER MONITOR</div>
+        <h2 class="section-title">Состояние сервера</h2>
+        <p class="section-description">
+            Информация о подключении к игровым серверам Java и Bedrock.
+        </p>
+
+        <div class="status-overview">
+            <div class="status-overview-icon">Z</div>
+            <div class="status-overview-text">
+                <span>ZYRION SMP NETWORK</span>
+                <h3>Игровая сеть</h3>
+                <p>Автоматический мониторинг будет подключён отдельно.</p>
+            </div>
+            <div class="status-not-connected">
+                <span></span>
+                Проверка не подключена
+            </div>
+        </div>
+
+        <div class="status-server-grid">
+            <article class="status-server-card">
+                <div class="status-card-top">
+                    <div class="status-edition-icon">J</div>
+                    <div>
+                        <span class="status-edition-label">JAVA EDITION</span>
+                        <h3>Java сервер</h3>
+                    </div>
+                </div>
+
+                <div class="status-state">
+                    <span class="status-state-indicator"></span>
+                    <span>Статус неизвестен</span>
+                </div>
+
+                <div class="status-data">
+                    <span>АДРЕС СЕРВЕРА</span>
+                    <strong>zyrion-smp.mc.mcfreehost.com</strong>
+                </div>
+
+                <div class="status-data">
+                    <span>ВЕРСИИ</span>
+                    <strong>1.21.1 – 26.3</strong>
+                </div>
+
+                <button class="status-copy-button" type="button"
+                    data-copy-address="zyrion-smp.mc.mcfreehost.com">
+                    Копировать адрес
+                </button>
+            </article>
+
+            <article class="status-server-card">
+                <div class="status-card-top">
+                    <div class="status-edition-icon bedrock-icon">B</div>
+                    <div>
+                        <span class="status-edition-label">BEDROCK EDITION</span>
+                        <h3>Bedrock сервер</h3>
+                    </div>
+                </div>
+
+                <div class="status-state">
+                    <span class="status-state-indicator"></span>
+                    <span>Статус неизвестен</span>
+                </div>
+
+                <div class="status-data">
+                    <span>АДРЕС СЕРВЕРА</span>
+                    <strong>bedrock.zyrion-smp.mc.mcfreehost.com</strong>
+                </div>
+
+                <div class="status-data">
+                    <span>ПОРТ</span>
+                    <strong>47729</strong>
+                </div>
+
+                <div class="status-data">
+                    <span>ВЕРСИИ</span>
+                    <strong>1.21.40 – 1.21.70</strong>
+                </div>
+
+                <button class="status-copy-button" type="button"
+                    data-copy-address="bedrock.zyrion-smp.mc.mcfreehost.com">
+                    Копировать адрес
+                </button>
+            </article>
+        </div>
+
+        <div class="status-bottom-panel">
+            <div class="status-bottom-symbol">i</div>
+            <div>
+                <strong>Почему статус неизвестен?</strong>
+                <p>
+                    Для отображения реального состояния необходим серверный
+                    мониторинг или API. Сейчас сайт показывает адреса
+                    подключения, но не проверяет доступность серверов.
+                </p>
+            </div>
+        </div>
+
+        <div class="status-actions">
+            <a href="#support" class="status-support-link">
+                Связаться с поддержкой →
+            </a>
+            <a href="#server" class="status-connect-link">
+                Инструкция подключения
+            </a>
+        </div>
+
+        <p class="status-copy-feedback" id="zyrionStatusFeedback"
+            aria-live="polite"></p>
+    </div>
+</section>
+
+<style>
+.zyrion-status {
+    overflow: hidden;
+}
+
+.status-overview {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 30px;
+    padding: 23px;
+    border: 1px solid rgba(170, 130, 220, .24);
+    border-radius: 17px;
+    background:
+        radial-gradient(circle at 90% 10%, rgba(135, 80, 190, .2), transparent 40%),
+        linear-gradient(130deg, #251c32, #14111b);
+}
+
+.status-overview-icon {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border: 1px solid rgba(190, 150, 240, .35);
+    border-radius: 17px;
+    background: linear-gradient(140deg, #8050b4, #342044);
+    color: white;
+    font-size: 31px;
+    font-weight: 900;
+}
+
+.status-overview-text {
+    min-width: 0;
+    flex: 1;
+}
+
+.status-overview-text > span {
+    color: #b995ed;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.status-overview-text h3 {
+    margin: 5px 0;
+    color: #f4eefc;
+    font-size: 20px;
+}
+
+.status-overview-text p {
+    margin: 0;
+    color: #a49aaa;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.status-not-connected {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 1px solid rgba(190, 150, 240, .2);
+    border-radius: 9px;
+    background: rgba(10, 9, 16, .3);
+    color: #c5a8e6;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.status-not-connected span,
+.status-state-indicator {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #a78bc7;
+}
+
+.status-server-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.status-server-card {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid rgba(170, 130, 220, .22);
+    border-radius: 17px;
+    background: linear-gradient(145deg, #201a2b, #121018);
+}
+
+.status-card-top {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.status-edition-icon {
+    display: grid;
+    place-items: center;
+    width: 47px;
+    height: 47px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: #3a2851;
+    color: #d8baff;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.bedrock-icon {
+    background: #243d54;
+    color: #b6d9ff;
+}
+
+.status-edition-label {
+    color: #b995ed;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.status-card-top h3 {
+    margin: 5px 0 0;
+    color: #f3edf9;
+    font-size: 18px;
+}
+
+.status-state {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 22px 0;
+    padding: 12px;
+    border: 1px solid rgba(170, 130, 220, .16);
+    border-radius: 9px;
+    background: rgba(10, 9, 16, .3);
+    color: #b7a9c6;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.status-data {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 17px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(170, 130, 220, .13);
+}
+
+.status-data > span {
+    color: #978aa5;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.2px;
+}
+
+.status-data strong {
+    overflow-wrap: anywhere;
+    color: #eee6f7;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.status-copy-button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    border: 1px solid rgba(180, 140, 230, .3);
+    border-radius: 10px;
+    background: #342346;
+    color: #e1caff;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.status-copy-button:hover {
+    background: #4b3066;
+}
+
+.status-bottom-panel {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-top: 20px;
+    padding: 19px;
+    border: 1px solid rgba(170, 130, 220, .18);
+    border-radius: 13px;
+    background: rgba(25, 19, 35, .6);
+}
+
+.status-bottom-symbol {
+    display: grid;
+    place-items: center;
+    width: 27px;
+    height: 27px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #38254f;
+    color: #d4b4ff;
+    font-weight: 900;
+}
+
+.status-bottom-panel strong {
+    color: #e8ddf3;
+    font-size: 12px;
+}
+
+.status-bottom-panel p {
+    margin: 7px 0 0;
+    color: #a69bad;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.status-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.status-support-link,
+.status-connect-link {
+    display: inline-flex;
+    justify-content: center;
+    padding: 13px 17px;
+    border: 1px solid rgba(180, 140, 230, .3);
+    border-radius: 10px;
+    color: #e2caff;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.status-support-link {
+    background: linear-gradient(105deg, #7650a3, #45285f);
+}
+
+.status-connect-link {
+    background: #191521;
+}
+
+.status-copy-feedback {
+    min-height: 16px;
+    margin: 12px 0 0;
+    color: #c6a8ed;
+    font-size: 11px;
+}
+
+@media (max-width: 700px) {
+    .status-server-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .status-overview {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .status-not-connected {
+        margin-left: 76px;
+    }
+}
+
+@media (max-width: 420px) {
+    .status-not-connected {
+        margin-left: 0;
+    }
+
+    .status-actions {
+        flex-direction: column;
+    }
+
+    .status-support-link,
+    .status-connect-link {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+</style>
+
+<script>
+(function () {
+    const buttons = document.querySelectorAll("[data-copy-address]");
+    const feedback = document.getElementById("zyrionStatusFeedback");
+
+    if (!feedback) return;
+
+    buttons.forEach(function (button) {
+        button.addEventListener("click", async function () {
+            const address = button.dataset.copyAddress;
+
+            try {
+                await navigator.clipboard.writeText(address);
+                feedback.textContent = "Адрес скопирован: " + address;
+            } catch (error) {
+                feedback.textContent =
+                    "Не удалось скопировать автоматически. Адрес: " + address;
+            }
+        });
+    });
+})();
+</script>
+
+<div class="order-rank-list">
+    <button class="order-rank active" type="button" data-order-rank="FLUGA" data-order-price="50">
+        <span class="order-rank-info"><strong>FLUGA</strong><small><del>100 ₽</del> <b class="sale-label">−50%</b></small></span>
+        <span class="order-rank-price"><del>100 ₽</del> 50 ₽</span>
+    </button>
+
+    <button class="order-rank" type="button" data-order-rank="FAVORITE" data-order-price="100">
+        <span class="order-rank-info"><strong>FAVORITE</strong><small><del>200 ₽</del> <b class="sale-label">−50%</b></small></span>
+        <span class="order-rank-price"><del>200 ₽</del> 100 ₽</span>
+    </button>
+
+    <button class="order-rank" type="button" data-order-rank="PREMIUM" data-order-price="125">
+        <span class="order-rank-info"><strong>PREMIUM</strong><small><del>250 ₽</del> <b class="sale-label">−50%</b></small></span>
+        <span class="order-rank-price"><del>250 ₽</del> 125 ₽</span>
+    </button>
+
+    <button class="order-rank" type="button" data-order-rank="ELITE" data-order-price="200">
+        <span class="order-rank-info"><strong>ELITE</strong><small><del>400 ₽</del> <b class="sale-label">−50%</b></small></span>
+        <span class="order-rank-price"><del>400 ₽</del> 200 ₽</span>
+    </button>
+
+    <button class="order-rank" type="button" data-order-rank="PHOENIX" data-order-price="275">
+        <span class="order-rank-info"><strong>PHOENIX</strong><small><del>550 ₽</del> <b class="sale-label">−50%</b></small></span>
+        <span class="order-rank-price"><del>550 ₽</del> 275 ₽</span>
+    </button>
+
+    <button class="order-rank" type="button" data-order-rank="SANTA" data-order-price="350">
+        <span class="order-rank-info"><strong>SANTA</strong><small><del>700 ₽</del> <b class="sale-label">−50%</b></small></span>
+        <span class="order-rank-price"><del>700 ₽</del> 350 ₽</span>
+    </button>
+
+    <button class="order-rank" type="button" data-order-rank="FEMBOY" data-order-price="450">
+        <span class="order-rank-info"><strong>FEMBOY</strong><small><del>900 ₽</del> <b class="sale-label">−50%</b></small></span>
+        <span class="order-rank-price"><del>900 ₽</del> 450 ₽</span>
+    </button>
+
+    <button class="order-rank" type="button" data-order-rank="KAISER" data-order-price="500">
+        <span class="order-rank-info"><strong>KAISER</strong><small><del>1000 ₽</del> <b class="sale-label">−50%</b></small></span>
+        <span class="order-rank-price"><del>1000 ₽</del> 500 ₽</span>
+    </button>
+
+    <button class="order-rank" type="button" data-order-rank="ZYRION" data-order-price="900">
+        <span class="order-rank-info"><strong>ZYRION</strong><small><del>1800 ₽</del> <b class="sale-label">−50%</b></small></span>
+        <span class="order-rank-price"><del>1800 ₽</del> 900 ₽</span>
+    </button>
+</div>
+
+<style>
+.order-rank-price {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+    color: #d9baff;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.order-rank-price del,
+.order-rank-info del {
+    color: #81768d;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.sale-label {
+    display: inline-block;
+    margin-left: 5px;
+    padding: 3px 6px;
+    border-radius: 5px;
+    background: #632d80;
+    color: #f0d9ff;
+    font-size: 9px;
+    font-weight: 900;
+}
+</style>
+
+<style>
+/* ZYRION SNOWFALL */
+
+#zyrionSnowfall {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 9997;
+}
+
+.zyrion-snowflake {
+    position: absolute;
+    top: -30px;
+    color: #fff;
+    opacity: 0;
+    user-select: none;
+    text-shadow: 0 0 8px rgba(190, 220, 255, .8);
+    animation: zyrionSnowFall linear infinite;
+    will-change: transform;
+}
+
+@keyframes zyrionSnowFall {
+    0% {
+        transform: translate3d(0, -30px, 0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: .8;
+    }
+    50% {
+        transform: translate3d(35px, 50vh, 0) rotate(180deg);
+        opacity: .75;
+    }
+    90% {
+        opacity: .6;
+    }
+    100% {
+        transform: translate3d(-25px, 105vh, 0) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #zyrionSnowfall {
+        display: none;
+    }
+}
+</style>
+
+<div id="zyrionSnowfall" aria-hidden="true"></div>
+
+<script>
+(function () {
+    const snowContainer = document.getElementById("zyrionSnowfall");
+
+    if (!snowContainer) return;
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+    }
+
+    const snowCount = window.innerWidth < 600 ? 24 : 45;
+    const snowSymbols = ["❄", "❅", "❆", "✧"];
+
+    for (let i = 0; i < snowCount; i++) {
+        const snowflake = document.createElement("span");
+
+        snowflake.className = "zyrion-snowflake";
+        snowflake.textContent =
+            snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+
+        const size = 9 + Math.random() * 13;
+        const duration = 9 + Math.random() * 14;
+        const delay = Math.random() * -20;
+
+        snowflake.style.left = Math.random() * 100 + "%";
+        snowflake.style.fontSize = size + "px";
+        snowflake.style.animationDuration = duration + "s";
+        snowflake.style.animationDelay = delay + "s";
+
+        snowContainer.appendChild(snowflake);
+    }
+})();
+</script>
+
+<section class="zyrion-rules" id="rules">
+    <div class="rules-container">
+
+        <div class="rules-heading">
+            <span class="rules-kicker">ZYRION SMP / OFFICIAL RULES</span>
+            <h2>Правила проекта</h2>
+            <p>Соблюдай правила сервера. Нарушения могут привести к наказанию.</p>
+            <div class="rules-version">RULES • ZYRION SMP</div>
+        </div>
+
+        <div class="rules-warning">
+            <strong>ВНИМАНИЕ</strong>
+            <p>Каждый игрок обязан ознакомиться с правилами проекта.</p>
+        </div>
+
+        <div class="rules-category">
+            <div class="rules-category-title">
+                <span>01</span>
+                <div>
+                    <h3>За что можно получить BAN?</h3>
+                    <p>Причины блокировки аккаунта и IP.</p>
+                </div>
+            </div>
+
+            <article class="rules-item">
+                <strong>1.1 — Читы</strong>
+                <p>Использование читерных клиентов Minecraft, благодаря которым игрок получает преимущество над другими игроками.</p>
+                <span class="rules-punishment">Бан по IP на 30 дней</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>1.2 — Продажа аккаунта</strong>
+                <p>Продажа собственного игрового аккаунта за реальные деньги и другие подобные сделки.</p>
+                <span class="rules-punishment">Бан по IP навсегда</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>1.3 — Продажа виртуальных вещей</strong>
+                <p>Продажа игровых предметов и виртуальных ценностей за реальные деньги.</p>
+                <span class="rules-punishment">Бан по IP навсегда</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>1.4 — Таргет игрока сервера</strong>
+                <p>Намеренное преследование и постоянное пресечение действий конкретного игрока.</p>
+                <span class="rules-punishment">Бан на 1 сутки</span>
+            </article>
+        </div>
+
+        <div class="rules-category">
+            <div class="rules-category-title">
+                <span>02</span>
+                <div>
+                    <h3>За что можно получить MUTE?</h3>
+                    <p>Нарушения правил общения.</p>
+                </div>
+            </div>
+
+            <article class="rules-item">
+                <strong>2.1 — Оскорбления</strong>
+                <p>Оскорбление других игроков проекта.</p>
+                <span class="rules-punishment">Мут от 30 минут до 3 часов</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>2.1.1 — Оскорбление родословной</strong>
+                <p>Оскорбления семьи и родословной игрока.</p>
+                <span class="rules-punishment">Мут от 3 до 12 часов</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>2.1.2 — Оскорбление религии или народа</strong>
+                <p>Оскорбление религии, национальности или народа.</p>
+                <span class="rules-punishment">Мут от 1 до 7 дней</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>2.1.3 — Оскорбление администрации</strong>
+                <p>Оскорбление представителей администрации проекта.</p>
+                <span class="rules-punishment">Мут на 1 час</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>2.2 — Провокация игрока</strong>
+                <p>Намеренная провокация другого участника конфликта.</p>
+                <span class="rules-punishment">Мут на 1 час</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>2.3 — Оскорбление проекта</strong>
+                <p>Оскорбление проекта ZYRION SMP.</p>
+                <span class="rules-punishment">Мут от 24 часов</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>2.4 — Оскорбление КП</strong>
+                <p>Оскорбление КП.</p>
+                <span class="rules-punishment">Мут от 2 часов</span>
+            </article>
+        </div>
+
+        <div class="rules-category">
+            <div class="rules-category-title">
+                <span>03</span>
+                <div>
+                    <h3>За что можно получить WARN / KICK?</h3>
+                    <p>Причины предупреждения или исключения с сервера.</p>
+                </div>
+            </div>
+
+            <article class="rules-item">
+                <strong>3.1 — Подозрение в читах</strong>
+                <p>Подозрительное поведение, требующее дополнительной проверки.</p>
+                <span class="rules-punishment">WARN / KICK</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>3.2 — Таргет игрока</strong>
+                <p>Намеренное преследование и целенаправленное создание неудобств другому игроку.</p>
+                <span class="rules-punishment">WARN / KICK</span>
+            </article>
+
+            <article class="rules-item">
+                <strong>3.3 — Непристойные постройки</strong>
+                <p>Создание построек непристойного характера, в том числе изображающих гениталии.</p>
+                <span class="rules-punishment">WARN / KICK</span>
+            </article>
+        </div>
+
+        <div class="rules-owner">
+            <div class="rules-owner-icon">Z</div>
+            <h3>Полномочия владельца</h3>
+            <p>
+                Владелец проекта имеет право изменять правила в любой момент.
+                Каждый игрок несёт ответственность за незнание правил проекта.
+            </p>
+        </div>
+
+        <div class="rules-contact">
+            <h3>Возникли вопросы?</h3>
+            <p>Обратись непосредственно к администрации ZYRION SMP.</p>
+            <a href="https://t.me/CVKME" target="_blank" rel="noopener noreferrer">
+                Связаться с администрацией →
+            </a>
+        </div>
+
+        <div class="rules-bottom">
+            ZYRION SMP © 2026 · OFFICIAL SERVER RULES
+        </div>
+    </div>
+</section>
+
+<style>
+.zyrion-rules {
+    padding: 75px 20px;
+    background:
+        radial-gradient(ellipse at top, rgba(117, 64, 176, .19), transparent 55%),
+        #100d16;
+    color: #f0e9f7;
+}
+
+.rules-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.rules-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.rules-kicker {
+    color: #bd91ef;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.rules-heading h2 {
+    margin: 15px 0 10px;
+    font-size: clamp(30px, 5vw, 43px);
+}
+
+.rules-heading p,
+.rules-category-title p {
+    color: #a99eb5;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+.rules-version {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 13px;
+    border: 1px solid #66438b;
+    border-radius: 20px;
+    color: #d8baff;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.rules-warning {
+    padding: 18px;
+    margin-bottom: 25px;
+    border: 1px solid rgba(190, 130, 240, .35);
+    border-radius: 13px;
+    background: rgba(110, 65, 155, .13);
+}
+
+.rules-warning strong {
+    color: #d9baff;
+    font-size: 12px;
+}
+
+.rules-warning p {
+    color: #b9adca;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.rules-category {
+    margin-top: 25px;
+    padding: 23px;
+    border: 1px solid rgba(170, 130, 220, .2);
+    border-radius: 17px;
+    background: linear-gradient(145deg, #20192a, #14111a);
+}
+
+.rules-category-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.rules-category-title > span {
+    display: grid;
+    place-items: center;
+    min-width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: #39254f;
+    color: #dfc4ff;
+    font-weight: 900;
+}
+
+.rules-category-title h3 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.rules-category-title p {
+    margin: 5px 0 0;
+    font-size: 11px;
+}
+
+.rules-item {
+    padding: 16px;
+    margin-top: 11px;
+    border: 1px solid rgba(170, 130, 220, .14);
+    border-radius: 11px;
+    background: rgba(10, 8, 15, .4);
+    transition: .2s ease;
+}
+
+.rules-item:hover {
+    border-color: rgba(185, 140, 235, .5);
+    transform: translateY(-2px);
+}
+
+.rules-item strong {
+    color: #e3cbff;
+    font-size: 13px;
+}
+
+.rules-item p {
+    color: #aaa0b5;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 9px 0;
+}
+
+.rules-punishment {
+    display: inline-block;
+    padding: 6px 9px;
+    border-radius: 6px;
+    background: rgba(115, 65, 155, .25);
+    color: #d7b4ff;
+    font-size: 10px;
+    font-weight: 900;
+}
+
+.rules-owner {
+    margin-top: 28px;
+    padding: 27px;
+    border: 1px solid rgba(190, 145, 240, .3);
+    border-radius: 16px;
+    background: linear-gradient(120deg, #352348, #191321);
+    text-align: center;
+}
+
+.rules-owner-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 14px;
+    border-radius: 14px;
+    background: #7545a3;
+    color: white;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.rules-owner h3,
+.rules-contact h3 {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.rules-owner p,
+.rules-contact p {
+    color: #b7a9c5;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.rules-contact {
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.rules-contact a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 13px 20px;
+    border-radius: 10px;
+    background: linear-gradient(110deg, #8551bd, #512b7e);
+    color: white;
+    font-size: 12px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.rules-bottom {
+    padding-top: 20px;
+    border-top: 1px solid rgba(170, 130, 220, .15);
+    color: #756b80;
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+@media (max-width: 600px) {
+    .zyrion-rules {
+        padding: 50px 13px;
+    }
+
+    .rules-category {
+        padding: 15px;
+    }
+
+    .rules-category-title h3 {
+        font-size: 16px;
+    }
+
+    .rules-item {
+        padding: 13px;
+    }
+}
+</style>
+
+</main>
+<footerooter class="footer">
+    <div class="container footer-inner">
+        <div class="footer-copy">
+            <strong>ZYRION SMP</strong><br>
+            Minecraft community project
+        </div>
+        <div class="footer-links">
+            <a href="#server">Сервер</a>
+            <a href="#donate">Привилегии</a>
+            <a href="#rules">Правила</a>
+            <a href="https://t.me/CVKME" target="_blank"
+                rel="noopener noreferrer">Telegram</a>
+        </div>
+    </div>
+</footer>
+
+</div>
+
+<script>
+"use strict";
+
+/* ZYRION SMP — STAGE 1 FOUNDATION */
+
+const ZYRION = {
+    name: "ZYRION SMP",
+    version: "1.0.0",
+    telegram: "https://t.me/CVKME",
+    stage: 1
+};
+
+const menuToggle = document.getElementById("menuToggle");
+const mobileOverlay = document.getElementById("mobileOverlay");
+const mobileClose = document.getElementById("mobileClose");
+
+function openMobileMenu() {
+    mobileOverlay.classList.add("open");
+    menuToggle.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+}
+
+function closeMobileMenu() {
+    mobileOverlay.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+}
+
+menuToggle.addEventListener("click", openMobileMenu);
+mobileClose.addEventListener("click", closeMobileMenu);
+
+mobileOverlay.addEventListener("click", function(event) {
+    if (event.target === mobileOverlay) {
+        closeMobileMenu();
+    }
+});
+
+document.querySelectorAll(".mobile-links a").forEach(function(link) {
+    link.addEventListener("click", closeMobileMenu);
+});
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        closeMobileMenu();
+    }
+});
+
+console.info(
+    ZYRION.name + " — stage " + ZYRION.stage + " initialized."
+);
+</script>
+</body>
+</html>
